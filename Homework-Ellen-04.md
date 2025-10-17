@@ -9,7 +9,7 @@
 | Additional Materials  | [Submit creative assignments](https://forms.gle/WrB5sQN4ogA9mPqf6)<br>[Assignment responses](https://docs.google.com/spreadsheets/d/1rps1o5-mhHQNy4qI1sON9-EWYc8fL9QG4v5e7z6nJCc/edit?gid=158820014#gid=158820014)<br>[Our Miro board](https://tinyurl.com/icm25-miro)<br>[Course syllabus](https://github.com/ITPNYU/ICM-2025-Code)<br>p5.js [Reference](https://p5js.org/reference/) / [Web Editor](https://editor.p5js.org/)<br>The Coding Train's [Intro to p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)<br>Allison Parrish’s [Creative Coding Notes](https://creative-coding.decontextualize.com/)<br>Patt Vira's [Make Art with Code](https://www.youtube.com/@pattvira)<br>xin xin's [Intro to p5.js](https://www.youtube.com/playlist?list=PLT233rQkMw761t_nQ_6GkejNT1g3Ew4PU)<br>Jack B. Du's [My Coding Show](https://www.youtube.com/@mycodingshow)<br>Qtv's [Creative Coding tutorials in Chinese](https://www.youtube.com/channel/UCzMs9qg50AW2LEpLDzHT5NA/videos) ([also on bilibili](https://space.bilibili.com/442343394))<br>[HappyCoding.io](https://happycoding.io/)
 
 ## Contents
-- [About Our Section](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen#about-our-section)
+- [About Our Section](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#about-our-section)
 - Week 8 • Oct 27 • Images, Pixels, Color
 - Week 9 • Nov 3 • Video and Pose Estimation
 - Week 10 • Nov 10 • Sound Synthesis
