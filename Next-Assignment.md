@@ -3,6 +3,7 @@
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md) | [Cheatsheet](https://docs.google.com/document/d/1xDKKYGmtY-IrgqN-FEIOnktDSXYflylJ/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
    - [All the ways to work with images](https://editor.p5js.org/icm4.0/sketches/_PURMKMsH)
    - [Red canvas, pixel-by-pixel](https://editor.p5js.org/icm4.0/sketches/-nkG6HPIr)
+   - [Random to white canvas, pixel-by-pixel](https://editor.p5js.org/icm4.0/sketches/J3YF8v0zA)
    - [Copy + Erased Cat](https://editor.p5js.org/icm4.0/sketches/EdpIVDSqU)
    - [Converting x,y to i](https://editor.p5js.org/icm4.0/sketches/UkFZnKDee3)
    - [Pixelated cat with get(x,y)](https://editor.p5js.org/icm4.0/sketches/P7INyIg9B)
