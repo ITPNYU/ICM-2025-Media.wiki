@@ -9,6 +9,7 @@
    - [Converting x,y to i](https://editor.p5js.org/icm4.0/sketches/UkFZnKDee3)
    - [Slow pixelated video mirror with get()](https://editor.p5js.org/icm4.0/sketches/OGSIfgFgy) | [Faster version with pixels[] array](https://editor.p5js.org/icm4.0/sketches/ZsjXSIVi0)
    - [HSB background](https://editor.p5js.org/icm4.0/sketches/HyqN7eujX)  | [color functions](https://editor.p5js.org/icm4.0/sketches/gIO1MKZW6)
+   - [Introduction to ICM:Media Spiel](https://docs.google.com/presentation/d/142lWu3xmL3OQ8el_nprk2fP4fdP1dMKXN-1zZhyr0_4/edit?usp=sharing)
  
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1_9Bnuy38U0g04aJJdlNNNH4bfDyeXduH/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true).
