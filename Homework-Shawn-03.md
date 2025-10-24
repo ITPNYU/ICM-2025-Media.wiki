@@ -16,8 +16,8 @@
    - [HSB background](https://editor.p5js.org/icm4.0/sketches/HyqN7eujX)  | [color functions](https://editor.p5js.org/icm4.0/sketches/gIO1MKZW6)
  
 * DO:
-   - [Complete this worksheet](https://docs.google.com/document/d/1RCO1ji_ny6RNJbV4vaWWHD-eLef0nPKx/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true).
-   - Work in pairs. Due in 2 weeks. Create and/or manipulate an image or video at the pixel level to create an alternative to the reality depicted in the source image. Describe your source image with 3 keywords. Describe your alternative reality with 3 keywords. Emphasize how they are different. Create a blog post documenting your work.
+   - [Complete this worksheet](https://docs.google.com/document/d/15JXtrPEO76X59YdmUKPO0IMmEdI_CFvI/edit?usp=drivesdk&ouid=102782770170109987421&rtpof=true&sd=true).
+   - Work in pairs, if you can. Due in 2 weeks. Create and/or manipulate an image or video at the pixel level to create an alternative to the reality depicted in the source image. Describe your source image with 3 keywords. Describe your alternative reality with 3 keywords. Emphasize how they are different. Create a blog post documenting your work.
    - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/02_pixels.md)
 
 * READ AND WATCH:
