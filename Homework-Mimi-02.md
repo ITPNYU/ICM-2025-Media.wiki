@@ -27,6 +27,7 @@
 
 #### ASK
    * Post your questions here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   * Lingwu: I noticed that in Task 2(in the worksheet), when I did not set pixelDensity(1), the line I drew moved to the top-right corner of the canvas. It went from width/2 to width, about 1/8 of the height. I did not know the reason why.
 
 #### Questions ([example questions](Example-Questions))
 
