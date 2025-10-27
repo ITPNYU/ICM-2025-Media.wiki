@@ -18,8 +18,12 @@ ICM Section 05 • Mond
 
 ### [Week 8 Slides](https://docs.google.com/presentation/d/1bUM7jSSBGwehwvlDCEeb8rs59ThoAJLzLC5t7zDNZyE/edit?slide=id.p#slide=id.p)
 
-- [Week 8 sketches for codingtrain videos](https://editor.p5js.org/jht1493/collections/XKr_AXpaT)
 - [thank you Ellen](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-8--oct-27--images-pixels-color)
+
+### DOM recap
+
+- what does the web look like?
+- [videokit demo](https://jht1493.net/p5videoKit/demo/)
 
 ### Prep for week 08
 
@@ -27,6 +31,7 @@ ICM Section 05 • Mond
   - [thecodingtrain createCapture](https://thecodingtrain.com/tracks/pixels/pixels/createCapture)
   - [thecodingtrain video-photobooth](https://thecodingtrain.com/tracks/pixels/pixels/video-photobooth)
   - [thecodingtrain pixel-array](https://thecodingtrain.com/tracks/pixels/more-p5/pixel-array)
+  - [Week 8 sketches for codingtrain videos](https://editor.p5js.org/jht1493/collections/XKr_AXpaT)
 
 ### In class
 
@@ -62,7 +67,7 @@ ICM Section 05 • Mond
   - [`translate()` + `rotate()` + `push()` + `pop()`](https://editor.p5js.org/enickles/sketches/BXOH0Rr2F)
   - [`translate()` + `rotate()` with multicolor squares](https://editor.p5js.org/enickles/sketches/nQ64Yb-kG)
 - [All the ways to create
-  images](https://docs.google.com/document/d/13pGhsnoejJ0ul5add8TpQqGbdZdnILw3xBOM_I53yxA/edit)
+  images](https://docs.google.com/document/d/1xDKKYGmtY-IrgqN-FEIOnktDSXYflylJ/edit#heading=h.gjdgxs)
 - [Getting started with image
   files](https://editor.p5js.org/enickles/sketches/d8a2T036R)
 - [Animating images](https://editor.p5js.org/enickles/sketches/uyKCj60qp)
