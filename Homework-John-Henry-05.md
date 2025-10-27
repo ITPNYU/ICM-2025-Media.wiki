@@ -21,7 +21,7 @@ ICM Section 05 • Mond
 - [Week 8 sketches for codingtrain videos](https://editor.p5js.org/jht1493/collections/XKr_AXpaT)
 - [thank you Ellen](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-8--oct-27--images-pixels-color)
 
-# Prep for week 08
+### Prep for week 08
 
 - WATCH • [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 - 11.3
   - [thecodingtrain createCapture](https://thecodingtrain.com/tracks/pixels/pixels/createCapture)
