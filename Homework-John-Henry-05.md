@@ -25,6 +25,7 @@ ICM Section 05 • Mond
 - what does code execution look like?
 - what does the web look like?
 - [videokit demo](https://jht1493.net/p5videoKit/demo/)
+  - [live-tile-3x6-face-mesh](https://jht1493.net/p5videoKit/demo/index.html?u=8&d=settings/live-tile-3x6-face-mesh.json)
 
 ### Prep for week 08
 
