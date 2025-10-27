@@ -22,6 +22,7 @@ ICM Section 05 • Mond
 
 ### DOM recap
 
+- what does code execution look like?
 - what does the web look like?
 - [videokit demo](https://jht1493.net/p5videoKit/demo/)
 
