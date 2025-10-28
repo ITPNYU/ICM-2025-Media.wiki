@@ -60,7 +60,7 @@ With this in mind:
 * Please follow [this citation guide](https://guides.library.harvard.edu/c.php?g=1330621&p=10046069)
 * If you fail to disclose the use of AI, you will receive a 0 on the assignment.
 
-<details>
+<details open>
 <summary>
 
 # Week 1
