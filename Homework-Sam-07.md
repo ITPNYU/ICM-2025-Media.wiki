@@ -67,4 +67,24 @@ With this in mind:
 
 </summary>
 
+## Outline
+* Continue AI Discussion
+* Introduction to Pixels
+
+## Links and Resources to Review
+* Review [ICM Media Week 1 Notes](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/01_pixels.md)
+   * The weekly ICM notes should be reviewed
+* LOTS of Videos in the [weekly notes](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/01_pixels.md#basics). 
+
+### Slides and Demos
+
+* [Slides](https://docs.google.com/presentation/d/1T-HpKhaVbgBUWN3xNkrWBH7X-5vD_GPEjdl89im0Gd0/edit?usp=sharing)  
+* Demos
+    * 
+
+## Assignment
+- [ ] [Week 8 Worksheet](https://docs.google.com/document/d/17BPpx0kPQHKuI94wHsyovkwUHzPNXM4J/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
+- [ ] Work in pairs. Due in 2 weeks. Create and/or manipulate an image or video at the pixel level to create an alternative to the reality depicted in the source image. Describe your source image with 3 keywords. Describe your alternative reality with 3 keywords. Emphasize how they are different. Create a blog post documenting your work.
+- [ ] Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/02_pixels.md)
+
 </details>
