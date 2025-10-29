@@ -1,1 +1,1 @@
-What do the different colors mean in our text editor?
+What do the different font colors mean in our text editor?
