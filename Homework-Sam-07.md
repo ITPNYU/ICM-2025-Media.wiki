@@ -76,11 +76,22 @@ With this in mind:
    * The weekly ICM notes should be reviewed
 * LOTS of Videos in the [weekly notes](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/01_pixels.md#basics). 
 
+### Misc Links
+* [AI Purity Test](https://www.aipuritytest.org/)
+   * [Tina Tarighian](https://tina.zone/index.html)
+* [Get your flu shot, free through NYU](https://www.nyu.edu/students/wellbeing/clinical-services/medical-services/vaccines/free-flu-shots.html)
+* [Anti-Capitalist Software Licsence](https://anticapitalist.software/)
+   * [Open Source](https://en.wikipedia.org/wiki/Open_source)
+* [Solar Powered Website](https://solar.lowtechmagazine.com/about/the-solar-website)
+
 ### Slides and Demos
 
 * [Slides](https://docs.google.com/presentation/d/1T-HpKhaVbgBUWN3xNkrWBH7X-5vD_GPEjdl89im0Gd0/edit?usp=sharing)  
 * Demos
-    * 
+    * [pixel array demo](https://github.com/samheckle/icm-media-fa-25/blob/main/week8_pixel_demo/sketch.js)
+        * [live site](https://samheckle.github.io/icm-media-fa-25/week8_pixel_demo/) on github pages
+        * using `.loadPixels()` on an image object to retrieve the `.pixels` array
+        * modified the pixels using the specific index of each pixel with `+=4` inside our loop
 
 ## Assignment
 - [ ] [Week 8 Worksheet](https://docs.google.com/document/d/17BPpx0kPQHKuI94wHsyovkwUHzPNXM4J/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
