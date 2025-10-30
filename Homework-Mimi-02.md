@@ -29,6 +29,8 @@
    * Post your questions here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    * Lingwu: I noticed that in Task 2(in the worksheet), when I did not set pixelDensity(1), the line I drew moved to the top-right corner of the canvas. It went from width/2 to width, about 1/8 of the height. I did not know the reason why.
    * Betty: when I was creating the HSB color spectrum, I found out I can't get the exact same result as the 'picking colors' link. I tried mapping the hue value to both 255 and 360, but still can't get the same result. Also does p5js just automatically sets the default HSB values to (255,255,255) just like the RGB mode, even if HSB actually uses (360,100,100) in other places?
+   * Eshaan: In my cat.jpg pixel manipulation code, the cartesian (x,y) coordinate values are behaving unexpectedly. Two points on the canvas have the same coordinates. What mistake have I made in my setup() or otherwise that produces this result?
+
 
 #### Questions ([example questions](Example-Questions))
 
