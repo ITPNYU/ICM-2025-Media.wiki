@@ -1,3 +1,9 @@
+# Week 9
+# RESOURCES FROM CLASS:
+   - [Drawing with Video](https://editor.p5js.org/shawn/sketches/esDKCeC8N)
+   - [Nose Drawing with ml5/BodyPose](https://editor.p5js.org/shawn/sketches/qwe9uiKKC)
+   - [p5LiveMedia Basics](https://editor.p5js.org/shawn/sketches/iOwd_ho4S)
+
 # Week 8
 * RESOURCES FROM CLASS:
    - [Video](https://editor.p5js.org/shawn/sketches/JogB7tAH7)
