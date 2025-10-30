@@ -4,6 +4,29 @@
    - [Nose Drawing with ml5/BodyPose](https://editor.p5js.org/shawn/sketches/qwe9uiKKC)
    - [p5LiveMedia Basics](https://editor.p5js.org/shawn/sketches/iOwd_ho4S)
 
+* DO:
+   - Work in pairs if you can. Due next week. Manipulate an image or video **at the pixel level*** to create an alternative reality to the one depicted in the original image. No sound. The image should change over the course of the minute. What is revealed? What is lost?
+   - Demo your experience in class.  Here are some ideas for making the demonstration better:
+      - If the change happens through user interaction, plan out the interaction ahead of time so the change is both intentional and repeatable. We will experience each project 2x.
+      - Use the p5 editor's _**fullscreen**_ link to show your project fullscreen. You can access it through the File >> Share menu.
+      - Use `createCanvas(windowWidth, windowHeight);`
+      - Position and size screen elements in relation to the canvas width and height.
+      - If your image is not big enough to fill the entire screen, be mindful about the color you select for the canvas.
+      - Look at Rothko's Cat for [sample code](https://editor.p5js.org/icm4.0/sketches/QhaSfqTDZ).
+   - Create a blog post documenting your work. Address / include the following:
+      - Choose 3 words to describe how the image changes over time. Think about how the words answer the questions: What is revealed, what is lost?
+      - Links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/02_pixels.md)
+
+* READ AND WATCH:
+   * [Sound Videos](https://thecodingtrain.com/tracks/sound/sound/1-loading-and-playing) Focus on: Loading + Playing, Timing, Jumps + Cues, Amplitude Analysis, Mic Input, Sound Viz | [Code](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_sound)
+   *  Chapter 13 through Ex. 13.3 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
+   * [More sound stuff](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/03_sound.md)
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+
+
 # Week 8
 * RESOURCES FROM CLASS:
    - [Video](https://editor.p5js.org/shawn/sketches/JogB7tAH7)
