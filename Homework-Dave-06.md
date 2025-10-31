@@ -1,6 +1,9 @@
 # Week 9
 
 * RESOURCES FROM CLASS:
+   - [Dave's Notion Notes](https://colonelpanix.notion.site/ICM-Code-2025-Week-9-Image-Filters-Body-Tracking-Module-2631fa2e49d9819291ebdafc7fd98b68?pvs=74)
+
+* RESOURCES:
    - [Pixels Part 2: Color](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/02_pixels.md)
    - [push() pop()](https://editor.p5js.org/icm4.0/sketches/Ry2caYVmD)
    - [Mirror](https://editor.p5js.org/icm4.0/sketches/wP4mP8Ij4)
