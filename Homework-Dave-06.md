@@ -3,7 +3,7 @@
 * RESOURCES FROM CLASS:
    - [Dave's Notion Notes](https://colonelpanix.notion.site/ICM-Code-2025-Week-9-Image-Filters-Body-Tracking-Module-2631fa2e49d9819291ebdafc7fd98b68?pvs=74)
 
-* RESOURCES:
+* RESOURCES ON PIXELS:
    - [Pixels Part 2: Color](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/02_pixels.md)
    - [push() pop()](https://editor.p5js.org/icm4.0/sketches/Ry2caYVmD)
    - [Mirror](https://editor.p5js.org/icm4.0/sketches/wP4mP8Ij4)
@@ -11,6 +11,11 @@
    - [Slit-scan video](https://editor.p5js.org/icm4.0/sketches/Cx6rvfvQD)
    - [Time Delay](https://editor.p5js.org/icm4.0/sketches/C7ojb8xqQ)
    - [Color Theory Examples](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+
+* RESOURCES ON BODY TRACKING:
+   - [ML5 Library and Tutorials](https://docs.ml5js.org/#/)
+   - [Pose Detection on Coding Train](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-bodypose/pose-detection)
+   - [Hand Pose Detection on Coding Train](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/hand-pose)
 
 * DO:
    - Work in pairs. Due next week. Manipulate an image or video **at the pixel level*** to create an alternative reality to the one depicted in the original image. No sound. The image should change over the course of the minute. What is revealed? What is lost? Use the properties of color to focus our attention. 
@@ -21,6 +26,7 @@
       - Use `createCanvas(windowWidth, windowHeight);`
       - Position and size screen elements in relation to the canvas width and height.
       - If your image is not big enough to fill the entire screen, be mindful about the color you select for the canvas.
+      - Feel free to use Pose Detection from the ML5 library, but note that your project should still contain some pixel manipulation.
       - Look at Rothko's Cat for [sample code](https://editor.p5js.org/icm4.0/sketches/QhaSfqTDZ).
    - Create a blog post documenting your work. Address / include the following:
       - Choose 3 words to describe how the image changes over time. Think about how the words answer the questions: What is revealed, what is lost?
