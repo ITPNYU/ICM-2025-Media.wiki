@@ -25,6 +25,8 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+   * Richard -- [Shards] (https://editor.p5js.org/ludwig.peking/sketches/CNgbWvPEl) 
+
 
 
 # Week 8
