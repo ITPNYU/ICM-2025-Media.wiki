@@ -2,12 +2,75 @@ ICM Section 05 • Mond
 
 - [Week 1 - 7 • Code](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-John-Henry-05)
 - [Week 8 • Oct 27 • Pixels: Pixels as Data](#week-8--oct-27--pixels-pixels-as-data)
-<!-- - [Week 9 Video](#week-9-video)
-- [Week 10 Sound Analysis](#week-10-sound-analysis)
+- [Week 9 Video](#week-9-video)
+<!-- - [Week 10 Sound Analysis](#week-10-sound-analysis)
 - [Week 11 Sound Synthesis](#week-11-sound-synthesis)
 - [Week 12 Text Data](#week-12-text-data)
 - [Week 13 prototype presentation](#week-13-prototype-presentation)
 - [Week 14 Final Project Presentation](#week-14-final-project-presentation) -->
+
+<details open>
+<summary>
+
+## Week 9 Video
+
+</summary>
+
+### [Week 9 Slides]()
+
+### Resources
+
+- [01_pixels - Week 8 syllabus resources](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/01_pixels.md)
+<!-- - [Week 8 sketches](https://editor.p5js.org/jht1493/collections/XKr_AXpaT) -->
+- [02_pixels - Week 9 syllabus resources](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/02_pixels.md)
+<!-- - [Week 9 sketches](https://editor.p5js.org/jht1493/collections/4fE4Q_kUE) -->
+
+#### prior ml5js tutorials
+
+- machine learning algorithms:
+  - [Video 7.1 ml5.js: Pose Estimation with PoseNet](https://thecodingtrain.com/tracks/archive/archive/ml5/1-finding-keypoints) ~15min
+    - [docs ml5js posenet - ](https://archive-docs.ml5js.org/#/reference/posenet)
+
+#### latest ml5js tutorials
+
+- [ml5.js 1.0 and Guest Conductor Patt Vira](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/0-introduction/patt-vira) ~55min
+
+- [A Beginner's Guide to Machine Learning in JavaScript with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide) ~24min
+
+- [image-classification](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/1-classification/image-classification) ~31min
+
+- [pose-detection](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-bodypose/pose-detection) ~21min
+
+#### latest ml5js documentation
+
+- [ml5js.org](https://docs.ml5js.org/#/)
+
+- [bodypose example](https://docs.ml5js.org/#/reference/bodypose)
+
+### p5videoKit
+
+- [p5VideoKit - a dashboard for mixing video in the browser](https://jht1493.net/p5videoKit/demo/)
+
+### Class Exercise
+
+- composing and re-mixing algorithms
+
+- DOM Kit
+  - [3.5 DOM Kit slider checkbox select](https://editor.p5js.org/jht9629-nyu/sketches/UYiQ_IKf2)
+- pixel algorithms
+  - [11.3 The Pixel Array](https://editor.p5js.org/jht9629-nyu/sketches/a0HDzoroq)
+  - [11.4 Brightness Mirror](https://editor.p5js.org/jht9629-nyu/sketches/1DfZ5dRU1)
+  - [11.6 Painting with Pixels](https://editor.p5js.org/jht9629-nyu/sketches/sd8fP5xtL)
+  <!-- - [103-fire-effect](https://thecodingtrain.com/tracks/pixels/103-fire-effect) -->
+
+### Assignment due the night before our next class:
+
+- CREATE •
+- Work in pairs - continue from last week. Create and/or manipulate an image or video at the pixel level to create an alternative of the reality depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. Create a blog post documenting your work.
+
+- Submit your assignment on [our homework form](https://forms.gle/hKcFygpJhZ2boUR5A).
+
+</details>
 
 <details open>
 <summary>
