@@ -25,12 +25,6 @@ ICM Section 05 • Mond
 - [02_pixels - Week 9 syllabus resources](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/02_pixels.md)
 <!-- - [Week 9 sketches](https://editor.p5js.org/jht1493/collections/4fE4Q_kUE) -->
 
-#### prior ml5js tutorials
-
-- machine learning algorithms:
-  - [Video 7.1 ml5.js: Pose Estimation with PoseNet](https://thecodingtrain.com/tracks/archive/archive/ml5/1-finding-keypoints) ~15min
-    - [docs ml5js posenet - ](https://archive-docs.ml5js.org/#/reference/posenet)
-
 #### latest ml5js tutorials
 
 - [ml5.js 1.0 and Guest Conductor Patt Vira](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/0-introduction/patt-vira) ~55min
@@ -46,6 +40,12 @@ ICM Section 05 • Mond
 - [ml5js.org](https://docs.ml5js.org/#/)
 
 - [bodypose example](https://docs.ml5js.org/#/reference/bodypose)
+
+#### prior ml5js tutorials
+
+- machine learning algorithms:
+  - [Video 7.1 ml5.js: Pose Estimation with PoseNet](https://thecodingtrain.com/tracks/archive/archive/ml5/1-finding-keypoints) ~15min
+    - [docs ml5js posenet - ](https://archive-docs.ml5js.org/#/reference/posenet)
 
 ### p5videoKit
 
@@ -66,7 +66,7 @@ ICM Section 05 • Mond
 ### Assignment due the night before our next class:
 
 - CREATE •
-- Create and/or manipulate an image or video at the pixel level. Create a blog post documenting your work.
+- Create and/or manipulate an image or video at the pixel level. Consider using DOM input elements or ml5js to control some parameter in your sketch. Create a blog post documenting your work.
 
   - Submit your assignment on [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7).
 
