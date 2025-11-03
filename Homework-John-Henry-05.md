@@ -2,7 +2,7 @@ ICM Section 05 • Mond
 
 - [Week 1 - 7 • Code](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-John-Henry-05)
 - [Week 8 • Oct 27 • Pixels: Pixels as Data](#week-8--oct-27--pixels-pixels-as-data)
-- [Week 9 Video](#week-9-video)
+- [Week 9 • Nov 3 • Video](#week-9-video)
 <!-- - [Week 10 Sound Analysis](#week-10-sound-analysis)
 - [Week 11 Sound Synthesis](#week-11-sound-synthesis)
 - [Week 12 Text Data](#week-12-text-data)
@@ -12,7 +12,7 @@ ICM Section 05 • Mond
 <details open>
 <summary>
 
-## Week 9 Video
+## Week 9 • Nov 3 • Video
 
 </summary>
 
@@ -62,13 +62,22 @@ ICM Section 05 • Mond
   - [11.4 Brightness Mirror](https://editor.p5js.org/jht9629-nyu/sketches/1DfZ5dRU1)
   - [11.6 Painting with Pixels](https://editor.p5js.org/jht9629-nyu/sketches/sd8fP5xtL)
   <!-- - [103-fire-effect](https://thecodingtrain.com/tracks/pixels/103-fire-effect) -->
+- [Other sketches ICM-Week-9-Class](https://editor.p5js.org/jht1493/collections/4fE4Q_kUE)
 
 ### Assignment due the night before our next class:
 
 - CREATE •
-- Create and/or manipulate an image or video at the pixel level. Consider using DOM input elements or ml5js to control some parameter in your sketch. Create a blog post documenting your work.
+
+  - Create and/or manipulate an image or video at the pixel level. Consider using DOM input elements or ml5js to control some parameter in your sketch. Create a blog post documenting your work.
 
   - Submit your assignment on [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7).
+
+- READ AND WATCH:
+
+  - [Sound Videos](https://thecodingtrain.com/tracks/sound/sound/1-loading-and-playing) Focus on: Loading + Playing, Timing, Jumps + Cues, Amplitude Analysis, Mic Input, Sound Viz | [Code](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_sound)
+  - Chapter 13 through Ex. 13.3 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
+
+- [Additional sound resources](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/03_sound.md)
 
 </details>
 
