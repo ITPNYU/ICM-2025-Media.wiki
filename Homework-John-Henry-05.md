@@ -2,7 +2,7 @@ ICM Section 05 • Mond
 
 - [Week 1 - 7 • Code](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-John-Henry-05)
 - [Week 8 • Oct 27 • Pixels: Pixels as Data](#week-8--oct-27--pixels-pixels-as-data)
-- [Week 9 • Nov 3 • Video](#week-9-video)
+- [Week 9 • Nov 3 • Video](#week-9--nov-3--video)
 <!-- - [Week 10 Sound Analysis](#week-10-sound-analysis)
 - [Week 11 Sound Synthesis](#week-11-sound-synthesis)
 - [Week 12 Text Data](#week-12-text-data)
