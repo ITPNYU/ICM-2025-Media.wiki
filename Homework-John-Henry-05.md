@@ -66,8 +66,8 @@ ICM Section 05 • Mond
   - [11.3 The Pixel Array](https://editor.p5js.org/jht9629-nyu/sketches/a0HDzoroq)
   - [11.4 Brightness Mirror](https://editor.p5js.org/jht9629-nyu/sketches/1DfZ5dRU1)
   - [11.6 Painting with Pixels](https://editor.p5js.org/jht9629-nyu/sketches/sd8fP5xtL)
-  <!-- - [103-fire-effect](https://thecodingtrain.com/tracks/pixels/103-fire-effect) -->
-- [Other sketches ICM-Week-9-Class](https://editor.p5js.org/jht1493/collections/4fE4Q_kUE)
+      <!-- - [103-fire-effect](https://thecodingtrain.com/tracks/pixels/103-fire-effect) -->
+    <!-- - [Other sketches ICM-Week-9-Class](https://editor.p5js.org/jht1493/collections/4fE4Q_kUE) -->
 
 ### Assignment due the night before our next class:
 
