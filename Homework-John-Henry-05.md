@@ -46,15 +46,15 @@ ICM Section 05 • Mond
 
 - [bodypose example](https://docs.ml5js.org/#/reference/bodypose)
 
-#### prior ml5js tutorials
+<!-- #### prior ml5js tutorials
 
 - machine learning algorithms:
   - [Video 7.1 ml5.js: Pose Estimation with PoseNet](https://thecodingtrain.com/tracks/archive/archive/ml5/1-finding-keypoints) ~15min
-    - [docs ml5js posenet - ](https://archive-docs.ml5js.org/#/reference/posenet)
+    - [docs ml5js posenet - ](https://archive-docs.ml5js.org/#/reference/posenet) -->
 
-### p5videoKit
+<!-- ### p5videoKit
 
-- [p5VideoKit - a dashboard for mixing video in the browser](https://jht1493.net/p5videoKit/demo/)
+- [p5VideoKit - a dashboard for mixing video in the browser](https://jht1493.net/p5videoKit/demo/) -->
 
 ### Class Exercise
 
