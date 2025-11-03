@@ -33,12 +33,12 @@ ICM Section 05 • Mond
 
 - [A Beginner's Guide to Machine Learning in JavaScript with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide) ~24min
 
-<!-- - [image-classification](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/1-classification/image-classification) ~31min -->
-
-<!-- - [pose-detection](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-bodypose/pose-detection) ~21min -->
-
 - [Pose Estimation with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-bodypose/pose-detection) ~22min
 - [Hand Pose Detection with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/hand-pose) ~16min
+- [Face Mesh with ml5.js](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/facemesh)
+
+<!-- - [image-classification](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/1-classification/image-classification) ~31min -->
+<!-- - [pose-detection](https://thecodingtrain.com/tracks/ml5js-beginners-guide/ml5/7-bodypose/pose-detection) ~21min -->
 
 #### latest ml5js documentation
 
