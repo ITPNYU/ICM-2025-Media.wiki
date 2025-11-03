@@ -25,7 +25,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
-   * Richard -- [Shards](https://editor.p5js.org/ludwig.peking/sketches/CNgbWvPEl), [Pinch and Throw it hard](https://editor.p5js.org/ludwig.peking/sketches/0iWetphFX), [Pinching Your Shards](https://editor.p5js.org/ludwig.peking/sketches/lpYlyuE4g)
+   * Richard -- progress: [Shards](https://editor.p5js.org/ludwig.peking/sketches/CNgbWvPEl), [Pinch and Throw it hard](https://editor.p5js.org/ludwig.peking/sketches/0iWetphFX), result: [Pinching Your Shards](https://editor.p5js.org/ludwig.peking/full/lpYlyuE4g)
 
 
 
