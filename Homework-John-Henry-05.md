@@ -66,9 +66,9 @@ ICM Section 05 • Mond
 ### Assignment due the night before our next class:
 
 - CREATE •
-- Work in pairs - continue from last week. Create and/or manipulate an image or video at the pixel level to create an alternative of the reality depicted in the source image. Describe in 1-3 keywords how your image feels different from the source image. Create a blog post documenting your work.
+- Create and/or manipulate an image or video at the pixel level. Create a blog post documenting your work.
 
-- Submit your assignment on [our homework form](https://forms.gle/hKcFygpJhZ2boUR5A).
+  - Submit your assignment on [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7).
 
 </details>
 
