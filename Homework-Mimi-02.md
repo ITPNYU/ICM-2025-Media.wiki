@@ -32,7 +32,7 @@
    * [More sound stuff](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/03_sound.md)
 
 #### Homework Links
-   * Christina, Liesl, Betty -- [Title of Blog Post](Link to Blog Post), [fishWorld](https://editor.p5js.org/tran.christina918/sketches/iCMxZABfr)
+   * Christina, Liesl, Betty -- [Christina's Blog](https://www.notion.so/ICM-Week-8-Group-Project-Blog-Post-296c224450b580a0996af22359b3c4eb?source=copy_link), [fishWorld](https://editor.p5js.org/tran.christina918/sketches/iCMxZABfr)
 
 ***
 
