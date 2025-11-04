@@ -39,7 +39,7 @@
    * [More sound stuff](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/03_sound.md)
 
 #### Homework Links
-   * Yutong/Leo -- [blog](https://leozhengblog.notion.site/Hands-Up-2a15eb5fd59f804db92eeb57b0ca6241?source=copy_link), [Hands up](https://editor.p5js.org/leoz1019/sketches/56axNZyqJ)
+   * Yutong + Leo -- [Blog](https://leozhengblog.notion.site/Hands-Up-2a15eb5fd59f804db92eeb57b0ca6241?source=copy_link), [Hands up](https://editor.p5js.org/leoz1019/full/56axNZyqJ)
 
 ***
 
