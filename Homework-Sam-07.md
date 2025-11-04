@@ -63,7 +63,7 @@ With this in mind:
 <details open>
 <summary>
 
-# Week 1
+# Week 8
 
 </summary>
 
@@ -96,6 +96,38 @@ With this in mind:
 ## Assignment
 - [ ] [Week 8 Worksheet](https://docs.google.com/document/d/17BPpx0kPQHKuI94wHsyovkwUHzPNXM4J/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
 - [ ] Work in pairs. Due in 2 weeks. Create and/or manipulate an image or video at the pixel level to create an alternative to the reality depicted in the source image. Describe your source image with 3 keywords. Describe your alternative reality with 3 keywords. Emphasize how they are different. Create a blog post documenting your work.
+- [ ] Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/02_pixels.md)
+
+</details>
+
+<details open>
+<summary>
+
+# Week 9
+
+</summary>
+
+## Outline
+* Continue Pixels
+* Pixels and Video
+* Pixels and Video and [ml5.js](https://docs.ml5js.org/#/)
+
+## Links and Resources to Review
+* Review [ICM Media Week 9 Notes](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/02_pixels.md)
+   * The weekly ICM notes should be reviewed
+*  Videos in the [weekly notes](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/02_pixels.md#more-tutorials-and-examples). 
+
+### Misc Links
+* [OpenProcessing](https://openprocessing.org/) to collaborate on same p5.js sketch.
+* Check out [Ellen's List of Cool ml5 Projects](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#examples-1) for inspiration
+
+### Slides and Demos
+
+* [Slides]()  
+* Demos
+
+## Assignment
+- [ ] Work in pairs. Due Week 10 (11/11). Create and/or manipulate an image or video at the pixel level to create an alternative to the reality depicted in the source image. Describe your source image with 3 keywords. Describe your alternative reality with 3 keywords. Emphasize how they are different. Create a blog post documenting your work.
 - [ ] Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/02_pixels.md)
 
 </details>
