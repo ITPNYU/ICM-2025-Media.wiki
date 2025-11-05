@@ -1,6 +1,9 @@
 ## Week 10 (HW Due Nov 12)
 
 * RESOURCES FROM CLASS:
+  - [Dave's Notion Notes](https://colonelpanix.notion.site/ICM-Code-Week-10-Sound-Module-Review-p5Sound-2631fa2e49d9814591efd77a35d19fc0?source=copy_link)
+
+* RESOURCES:
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/03_sound.md) | [p5.sound Reference](https://p5js.org/reference/p5.sound/)
    - [DO RE MI FA SOL LA TI DO: Scale Ratios](https://docs.google.com/spreadsheets/d/1uX-SM9GPBZFAGpAV5AId7f66OlZipWzIfmG-ubiqdWc/edit?usp=sharing)
    - [p5.SoundFile](https://editor.p5js.org/icm4.0/sketches/8WJe40eTh) | [Drum Samples](https://drive.google.com/drive/folders/1xghw9wsan1Y34abpcWidpj1P7y1GP6wS?usp=sharing)
