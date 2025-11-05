@@ -119,7 +119,7 @@ With this in mind:
 ## Links and Resources to Review
 * Review [ICM Media Week 9 Notes](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/02_pixels.md)
    * The weekly ICM notes should be reviewed
-*  Videos in the [weekly notes](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/02_pixels.md#more-tutorials-and-examples). 
+* Videos in the [weekly notes](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/02_pixels.md#more-tutorials-and-examples). 
 
 ### Misc Links
 * [OpenProcessing](https://openprocessing.org/) to collaborate on same p5.js sketch.
@@ -135,6 +135,10 @@ With this in mind:
         * added buttons via `createButton`
         * added slider via `createSlider`, retrieved value using `.value()`
         * discussed anonymous function syntax `() => {}`
+    * [webcam pixels](https://editor.p5js.org/samheckle/sketches/7dkQX9VQH)
+    * [using phone webcam](https://editor.p5js.org/samheckle/sketches/62j7gqbpB)
+    * [webcam delay](https://editor.p5js.org/samheckle/sketches/3M9J_B_Ol)
+    * [bodypose](https://editor.p5js.org/samheckle/sketches/7YBJkrtU4)
 
 ## Assignment
 - [ ] Work in pairs. Due Week 10 (11/11). Create and/or manipulate an image or video at the pixel level to create an alternative to the reality depicted in the source image. Describe your source image with 3 keywords. Describe your alternative reality with 3 keywords. Emphasize how they are different. Create a blog post documenting your work.
