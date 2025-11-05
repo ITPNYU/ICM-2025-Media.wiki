@@ -127,8 +127,12 @@ With this in mind:
 
 ### Slides and Demos
 
-* [Slides]()  
+* [Slides](https://docs.google.com/presentation/d/1sWxGYW8nJXA136MTA4C0dpk_eA9PVwQsNqhsGV-SddE/edit?usp=sharing)  
 * Demos
+    * [DOM demo](https://editor.p5js.org/samheckle/sketches/8MbnmShj3)
+        * added buttons via `createButton`
+        * added slider via `createSlider`, retrieved value using `.value()`
+        * discussed anonymous function syntax `() => {}`
 
 ## Assignment
 - [ ] Work in pairs. Due Week 10 (11/11). Create and/or manipulate an image or video at the pixel level to create an alternative to the reality depicted in the source image. Describe your source image with 3 keywords. Describe your alternative reality with 3 keywords. Emphasize how they are different. Create a blog post documenting your work.
