@@ -58,6 +58,7 @@
 * Jacob -- [Cubism?](https://editor.p5js.org/Oremoose/sketches/nav_WCe2x) | [Blog](https://oremoose.github.io/GradBlog/ICM/ICM-Homework-Wk-8--and--9)
 * Shentong & Yuechen - [Shentong's Blog](https://www.notion.so/Week-8-Image-Pixel-Manipulaation-29ca9f1b920d80c28d3bfb69051da1c3?source=copy_link),[Yuechen's Blog](https://www.notion.so/Week-8-Image-Pixel-Manipulation-Yuechen-Part-29ed824c4c328047af52fe8212f576b7?source=copy_link),[Skecth](https://editor.p5js.org/YuechenLiu/sketches/q0xqGgd8y)
 * James & Liyah - [James's Blog](https://james-kelleher.notion.site/Week-2-Pixels-and-global-composite-operations-2a2aa83422dd80a0a8c0f74952f2d17a), [Final Sketch](https://editor.p5js.org/jk3047/sketches/FKWSw7iwD)
+* Noora --[Blog](https://www.notion.so/WEEK09-2a2400f5c18680cc9a6dd036912ab2a0?source=copy_link),[FLUX](https://editor.p5js.org/noora0816/full/XVlRHWYib)
 
 
 # Week 8
