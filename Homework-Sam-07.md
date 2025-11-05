@@ -124,6 +124,8 @@ With this in mind:
 ### Misc Links
 * [OpenProcessing](https://openprocessing.org/) to collaborate on same p5.js sketch.
 * Check out [Ellen's List of Cool ml5 Projects](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#examples-1) for inspiration
+* [CSS properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties)
+    * [CSS City](https://css.city/practice/playing-games.html) to play around and get familiar with all the things in css
 
 ### Slides and Demos
 
