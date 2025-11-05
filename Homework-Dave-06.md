@@ -86,7 +86,7 @@
    * Allen +Steve --[Blog](https://www.notion.so/Week-8-9-29aa1cbb2c3380ce9ac1c835b64fb77f?source=copy_link), [The inner world](https://editor.p5js.org/zl6424-oss/full/YajDA1L3M)
    * Lydia + Merma --[Blog](https://www.notion.so/Intro-to-Comp-Media-26a1d4600d8e8041a04ed488827fab48?source=copy_link), [Parallel Face](https://editor.p5js.org/zw4947/sketches/jl_JbhLWW)
    * Alua + Kylie -- [Blog](https://www.notion.so/Week-9-2a2f985ceec08014ab08ceefadb0785f?source=copy_link), [index finger wand](https://editor.p5js.org/aluadesigns/sketches/zj_SyECLY)
-
+   * Tiachen + Olivia -- [Blog](https://www.notion.so/Pixel-2a09066e2c788079a834dfb9d7341a93?source=copy_link), [link](https://editor.p5js.org/olibiabi/sketches/8AO4u_Gvh)
 ***
 
 
