@@ -12,7 +12,7 @@
 
 
 * DO:
-   - [Complete this worksheet]().
+   - [Complete this worksheet](https://docs.google.com/document/d/1oCVKu6nsLAJEb2nHztOT0GaDK_oUpr8K/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true).
    - Listen to [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM) and then [train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1Bj3YR-3N0pdVw43Rxz9zStqzrL3GQ38N?usp=sharing).
    - Work in pairs. Due in 2 weeks. Create a 60s piece of music where music is any organization of sound with the capacity for narrative. No visuals. Just sound.
       - What parameters of sound are you working with? Texture, rhythm, melody, something else?
