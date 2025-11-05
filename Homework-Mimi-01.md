@@ -35,7 +35,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * elisa & arjun: elisa's blog (to put), [arjun's blog](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/icm_experiments_week-9_to_week-10); sketch (to put), code (to put).
-   * Jua & Maythana - [Jua's blog] (https://www.notion.so/Week-9-2a26da1aec6280a58eefffad7b277619)
+   * Jua & Maythana -[Jua's blog](https://www.notion.so/Week-9-2a26da1aec6280a58eefffad7b277619) 
 
 ***
 
