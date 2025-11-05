@@ -27,7 +27,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Richard -- progress: [Shards](https://editor.p5js.org/ludwig.peking/sketches/CNgbWvPEl), [Pinch and Throw it hard](https://editor.p5js.org/ludwig.peking/sketches/0iWetphFX), result: [Pinching Your Shards](https://editor.p5js.org/ludwig.peking/full/lpYlyuE4g)
    * Kassia&Minami -- [Blog](https://www.notion.so/ICM-Media-03-2a0771e09b3580e3adcedbcce515c47d), [Pixel Pond](https://editor.p5js.org/KassiaKang/sketches/oFuDZV5v8)
-
+* Jacob -- [Cubism?](https://editor.p5js.org/Oremoose/sketches/nav_WCe2x) | [Blog](https://oremoose.github.io/GradBlog/ICM/ICM-Homework-Wk-8--and--9)
 
 
 # Week 8
