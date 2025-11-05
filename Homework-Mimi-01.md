@@ -38,7 +38,7 @@
    * Jua & Maythana -[Color mirror](https://editor.p5js.org/Juakimmie/sketches/qwHXCVqQH),[Jua's blog](https://www.notion.so/Week-9-2a26da1aec6280a58eefffad7b277619) 
    * Valerie & Cody -- [Blog](https://www.notion.so/From-Reality-to-Painting-2a299ad6b53c803582ead189177efafc?source=copy_link), [Sketch](https://editor.p5js.org/Valerie-Lin/full/Z4g5jjms-)
    * Ana & Jasmine -- [Sketch](https://editor.p5js.org/sc8142/sketches/zMLngl1l7), [Blog](https://www.notion.so/Pixels-Creative-Assignment-week-9-2a1325e137c680bea1bad284d4e30ba3?source=copy_link)
-   * Julia & Ivan -- [Sketch](https://editor.p5js.org/JuliaQi/sketches/YzQIEs1Nl)
+   * Julia & Ivan -- [Sketch](https://editor.p5js.org/JuliaQi/sketches/YzQIEs1Nl), [Blog](https://magnificent-thrush-e21.notion.site/Week-9-Alternate-Reality-2a0af22aea588068987beecef228f91c?pvs=143)
 
 ***
 
