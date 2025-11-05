@@ -12,10 +12,10 @@
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1yLzUu_I-tzX5eG1ww9Xbf-lv_nhPx8yN/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true).
-   - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1Bj3YR-3N0pdVw43Rxz9zStqzrL3GQ38N?usp=sharing).
-   - Work in pairs. Due in 2 weeks. Create a 60s sound composition. No visuals. Just sound.
+   - Listen to [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM) and then [train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1Bj3YR-3N0pdVw43Rxz9zStqzrL3GQ38N?usp=sharing).
+   - Work in pairs. Due in 2 weeks. Create a 60s piece of music where music is any organization of sound with the capacity for narrative. No visuals. Just sound.
       - What parameters of sound are you working with? Texture, rhythm, melody, something else?
-      - Prepare 2-5 words to describe the sound as it progresses over the 60s. 
+      - Prepare 2-5 words to describe the sound as it progresses over the 60s. What is the narrative? (Can be abstract.)
       - Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
 
 * READ AND WATCH:
