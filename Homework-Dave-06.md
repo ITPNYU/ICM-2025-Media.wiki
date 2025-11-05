@@ -41,7 +41,7 @@
 #### Homework Links
    * Yutong + Leo -- [Blog](https://leozhengblog.notion.site/Hands-Up-2a15eb5fd59f804db92eeb57b0ca6241?source=copy_link), [Hands up](https://editor.p5js.org/leoz1019/full/56axNZyqJ)
    * Marcy +Yuqin --[Blog](https://www.notion.so/Week-7-8-Revitalized-Mars-2a23b21882be80a59e19eb7493584441?source=copy_link), [Revitalized Mars](https://editor.p5js.org/yg3785/full/wAwFIoDyD)
-   * Haoyu +Bolong（Baron） --[Blog](), [Control](https://editor.p5js.org/bx2255/full/-SffaiFiv)
+   * Haoyu +Bolong（Baron） --[Blog](https://www.notion.so/ICM-2a26b4ba34668059ba53f573f932104d?source=copy_link), [Control](https://editor.p5js.org/bx2255/full/-SffaiFiv)
 ***
 
 
