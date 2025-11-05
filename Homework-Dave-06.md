@@ -43,6 +43,7 @@
    * Marcy +Yuqin --[Blog](https://www.notion.so/Week-7-8-Revitalized-Mars-2a23b21882be80a59e19eb7493584441?source=copy_link), [Revitalized Mars](https://editor.p5js.org/yg3785/full/wAwFIoDyD)
    * Haoyu +Bolong（Baron） --[Blog](https://www.notion.so/ICM-2a26b4ba34668059ba53f573f932104d?source=copy_link), [Control](https://editor.p5js.org/bx2255/full/-SffaiFiv)
    * Allen +Steve --[Blog](https://www.notion.so/Week-8-9-29aa1cbb2c3380ce9ac1c835b64fb77f?source=copy_link), [The inner world](https://editor.p5js.org/zl6424-oss/full/YajDA1L3M)
+   * Lydia +Merma --[Blog](https://www.notion.so/Intro-to-Comp-Media-26a1d4600d8e8041a04ed488827fab48?source=copy_link), [Parallel Face](https://editor.p5js.org/zw4947/sketches/jl_JbhLWW)
 ***
 
 
