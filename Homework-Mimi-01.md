@@ -40,7 +40,7 @@
    * Ana & Jasmine -- [Sketch](https://editor.p5js.org/ana-konzen/full/r9vEuk5Jf), [Blog](https://www.notion.so/Pixels-2a25ddb24d8a80da92ecf45e713fd40c?source=copy_link), [Jasmine's Blog](https://www.notion.so/Pixels-Creative-Assignment-week-9-2a1325e137c680bea1bad284d4e30ba3?source=copy_link)
    * Julia & Ivan -- [Sketch](https://editor.p5js.org/JuliaQi/sketches/YzQIEs1Nl), [Blog](https://magnificent-thrush-e21.notion.site/Week-9-Alternate-Reality-2a0af22aea588068987beecef228f91c?pvs=143)
    * Lucas & Matt -- [Full-Sketch](https://editor.p5js.org/Matt-Blanco/full/lKdJqLDRt), [Editor Sketch](https://editor.p5js.org/Matt-Blanco/sketches/lKdJqLDRt), [Blog](https://mattblanco.me/blog/2025/11/04/icm-1)
-   * Jisoo & Raven -- [Sketch](https://editor.p5js.org/jk9077itp/sketches/ep06sC8Um)
+   * Jisoo & Raven -- [Sketch](https://editor.p5js.org/jk9077itp/sketches/ep06sC8Um)，[Sketch](https://editor.p5js.org/Raven2950/sketches/4sYhdMSMm)
    * Shloka & Nnenna -- [Sketch](https://editor.p5js.org/shlokamohanty/sketches/BckthllWN), [Blog](https://www.notion.so/Colors-Memory-Shloka-Nnenna-2a2066ee34fe8093967edca60e338cac?source=copy_link)
 
 ***
