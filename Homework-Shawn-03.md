@@ -60,6 +60,7 @@
 * James & Liyah - [James's Blog](https://james-kelleher.notion.site/Week-2-Pixels-and-global-composite-operations-2a2aa83422dd80a0a8c0f74952f2d17a), [Final Sketch](https://editor.p5js.org/jk3047/sketches/FKWSw7iwD)
 * Noora --[Blog](https://www.notion.so/WEEK09-2a2400f5c18680cc9a6dd036912ab2a0?source=copy_link),[FLUX](https://editor.p5js.org/noora0816/full/XVlRHWYib)
 * Minglu --[Blog](https://www.notion.so/Comp-Media-ITPG-GT-2233-003-2662233dd55a804084b8fad63b1ed2e2?p=2a02233dd55a80efb862e5df5a8262da&pm=c),[Ball & Draw](https://editor.p5js.org/mz4281/sketches/MH4H9s4cj)
+* Kurt -- [Pixels](https://www.notion.so/W9-2a21cbe4702a80cc8040f6ad884e5ebf?source=copy_link), [Magic Mirror](https://editor.p5js.org/kurtqian2002/sketches/RbzHrAWH-)
 
 
 # Week 8
