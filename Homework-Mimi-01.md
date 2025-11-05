@@ -34,7 +34,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
-   * elisa & arjun: elisa's blog (to put), [arjun's blog](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/icm_experiments_week-9_to_week-10); [sketch](https://arjunmakesthings.github.io/icm-2025/week-8_and_9_pixels/index.html) (open only in chrome; firefox doesn't get audio for some reason), [code](https://github.com/arjunmakesthings/icm-2025/blob/main/week-8_and_9_pixels/sketch-3.js) (well commented to understand everything). [repo-page](https://github.com/arjunmakesthings/icm-2025/tree/main/week-8_and_9_pixels)
+   * elisa & arjun: elisa's blog (to put), [arjun's blog](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/icm_experiments_week-9_to_week-10) | [sketch](https://arjunmakesthings.github.io/icm-2025/week-8_and_9_pixels/index.html) (open only in chrome; firefox doesn't get audio for some reason) | [code](https://github.com/arjunmakesthings/icm-2025/blob/main/week-8_and_9_pixels/sketch-3.js) (well commented to understand everything) | [repo-page (for all files)](https://github.com/arjunmakesthings/icm-2025/tree/main/week-8_and_9_pixels)
    * Jua & Maythana -[Color mirror](https://editor.p5js.org/Juakimmie/sketches/qwHXCVqQH),[Jua's blog](https://www.notion.so/Week-9-2a26da1aec6280a58eefffad7b277619) 
    * Valerie & Cody -- [Blog](https://www.notion.so/From-Reality-to-Painting-2a299ad6b53c803582ead189177efafc?source=copy_link), [Sketch](https://editor.p5js.org/Valerie-Lin/full/Z4g5jjms-)
 
