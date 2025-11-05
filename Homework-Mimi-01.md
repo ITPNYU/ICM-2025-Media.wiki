@@ -41,7 +41,7 @@
    * Julia & Ivan -- [Sketch](https://editor.p5js.org/JuliaQi/sketches/YzQIEs1Nl), [Blog](https://magnificent-thrush-e21.notion.site/Week-9-Alternate-Reality-2a0af22aea588068987beecef228f91c?pvs=143)
    * Lucas & Matt -- [Full-Sketch](https://editor.p5js.org/Matt-Blanco/full/lKdJqLDRt), [Editor Sketch](https://editor.p5js.org/Matt-Blanco/sketches/lKdJqLDRt), [Blog](https://mattblanco.me/blog/2025/11/04/icm-1)
    * Jisoo & Raven -- [Sketch](https://editor.p5js.org/jk9077itp/sketches/ep06sC8Um)
-   * Shloka & Nnenna -- [Sketch](https://editor.p5js.org/shlokamohanty/sketches/BckthllWN)
+   * Shloka & Nnenna -- [Sketch](https://editor.p5js.org/shlokamohanty/sketches/BckthllWN), [Blog](https://www.notion.so/Colors-Memory-Shloka-Nnenna-2a2066ee34fe8093967edca60e338cac?source=copy_link)
 
 ***
 
