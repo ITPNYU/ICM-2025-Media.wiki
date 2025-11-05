@@ -1,6 +1,6 @@
 ## Week 10
 * RESOURCES FROM CLASS:
-   - [Sound Part 1](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/03_sound.md)
+   - [Sound Part 1](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/03_sound.md) | [p5.sound Reference](https://p5js.org/reference/p5.sound/)
    - [DO RE MI FA SOL LA TI DO: Scale Ratios](https://docs.google.com/spreadsheets/d/1uX-SM9GPBZFAGpAV5AId7f66OlZipWzIfmG-ubiqdWc/edit?usp=sharing)
    - [p5.SoundFile](https://editor.p5js.org/icm4.0/sketches/8WJe40eTh) | [Drum Samples](https://drive.google.com/drive/folders/1xghw9wsan1Y34abpcWidpj1P7y1GP6wS?usp=sharing)
    - [Mic p5.FFT()](https://editor.p5js.org/icm4.0/sketches/Xs5E9gPoG)
