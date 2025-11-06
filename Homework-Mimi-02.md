@@ -6,9 +6,7 @@
    - [p5.SoundFile](https://editor.p5js.org/icm4.0/sketches/8WJe40eTh) | [Drum Samples](https://drive.google.com/drive/folders/1xghw9wsan1Y34abpcWidpj1P7y1GP6wS?usp=sharing)
    - [Mic p5.FFT()](https://editor.p5js.org/icm4.0/sketches/Xs5E9gPoG)
    - [Interactive p5.Oscillator() - Hearing Test](https://editor.p5js.org/icm4.0/sketches/cc1d9pqXA)
-   - [Oscillator: Outerspace v. In The Woods](https://editor.p5js.org/icm4.0/sketches/2RUsbuNNo)
-   - Video / Listening Examples
-      - [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM)
+   - [Oscillator Melodies: Outerspace v. In The Woods](https://editor.p5js.org/icm4.0/sketches/2RUsbuNNo)
 
 
 * DO:
