@@ -34,6 +34,7 @@
 #### Homework Links
    * Christina, Liesl, Betty -- [Christina's Blog](https://www.notion.so/ICM-Week-8-Group-Project-Blog-Post-296c224450b580a0996af22359b3c4eb?source=copy_link), [fishWorld](https://editor.p5js.org/tran.christina918/sketches/iCMxZABfr)
    * Brian B, Kayla -- [blog](https://www.notion.so/bjb2018/Hue-Shifter-2a2cc69c745e809b9aa3c1ec12c94bd8?source=copy_link)
+   * Noah Black, William Yao -- [blog](https://blog.noah.black/intro-to-comp-media/pixels-compression-bands/), [StretchBand](https://editor.p5js.org/william.yao24/sketches/ppok56BHv), [StretchWorld](https://editor.p5js.org/william.yao24/sketches/umPo61p9q)
 
 ***
 
