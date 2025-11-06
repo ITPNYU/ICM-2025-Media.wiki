@@ -34,7 +34,7 @@
 #### Homework Links
    * Christina, Liesl, Betty -- [Christina's Blog](https://www.notion.so/ICM-Week-8-Group-Project-Blog-Post-296c224450b580a0996af22359b3c4eb?source=copy_link), [fishWorld](https://editor.p5js.org/tran.christina918/sketches/iCMxZABfr)
    * Brian B, Kayla -- [blog](https://www.notion.so/bjb2018/Hue-Shifter-2a2cc69c745e809b9aa3c1ec12c94bd8?source=copy_link), [Hue Shyfter](https://editor.p5js.org/bthedrop/full/8BVNhVDNk)
-   * Noah Black, William Yao -- [blog](https://blog.noah.black/intro-to-comp-media/pixels-compression-bands/), [StretchBand](https://editor.p5js.org/william.yao24/sketches/ppok56BHv), [StretchWorld](https://editor.p5js.org/william.yao24/sketches/umPo61p9q)
+   * Noah Black, William Yao -- [blog](https://blog.noah.black/intro-to-comp-media/pixels-compression-bands/), [StretchBand](https://editor.p5js.org/william.yao24/sketches/ppok56BHv), [StretchWorld](https://editor.p5js.org/nsb8333/full/Wxw10xmoa)
    * Lingwu, Duan -- [Blog](https://www.notion.so/Pixel-Work-Blog-29e93d2e6df680d8bc6ae11409ab49c3), [Blinking Tree](https://editor.p5js.org/Lingwuli05/sketches/YCtL4zVr2)
    * Michael, Galt -- [Blog](https://www.notion.so/galtmacdermot/ICM-Week-10-Assignment-2a1367edf4ab8038b753dfa902ad868f), [Stars & Clouds](https://editor.p5js.org/galtmacdermot/full/jbb0XkJtB)
    * Gabriel&Alyssa--[project](https://editor.p5js.org/gg447062/full/YqZNGlh6a)
