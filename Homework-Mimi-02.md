@@ -38,6 +38,7 @@
    * Lingwu, Duan -- [Blog](https://www.notion.so/Pixel-Work-Blog-29e93d2e6df680d8bc6ae11409ab49c3), [Blinking Tree](https://editor.p5js.org/Lingwuli05/sketches/YCtL4zVr2)
    * Michael, Galt -- [Blog](https://www.notion.so/galtmacdermot/ICM-Week-10-Assignment-2a1367edf4ab8038b753dfa902ad868f), [Stars & Clouds](https://editor.p5js.org/MichaelNadavNYU/sketches/QkYW-oC5K)
    * Gabriel&Alyssa--[project](https://editor.p5js.org/gg447062/sketches/YqZNGlh6a)
+   * Antonia & Aditya -- [Lotus Flowers Everywhere](https://lotusflowerseverywhere.netlify.app/)
 
 ***
 
