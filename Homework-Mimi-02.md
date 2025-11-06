@@ -39,6 +39,7 @@
    * Michael, Galt -- [Blog](https://www.notion.so/galtmacdermot/ICM-Week-10-Assignment-2a1367edf4ab8038b753dfa902ad868f), [Stars & Clouds](https://editor.p5js.org/MichaelNadavNYU/sketches/QkYW-oC5K)
    * Gabriel&Alyssa--[project](https://editor.p5js.org/gg447062/full/YqZNGlh6a)
    * Antonia & Aditya -- [Lotus Flowers Everywhere](https://lotusflowerseverywhere.netlify.app/)
+   * Cathy & Eshaan -- [Sketch](https://editor.p5js.org/emd9533/full/dLswPBOqZ), [Blog](https://www.notion.so/Week-9-2a3fa643e37b80c3b0a2ed0e6ae126a6?source=copy_link)
 
 ***
 
