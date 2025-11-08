@@ -61,6 +61,7 @@
 * Noora --[Blog](https://www.notion.so/WEEK09-2a2400f5c18680cc9a6dd036912ab2a0?source=copy_link),[FLUX](https://editor.p5js.org/noora0816/full/XVlRHWYib)
 * Kurt -- [Pixels](https://www.notion.so/W9-2a21cbe4702a80cc8040f6ad884e5ebf?source=copy_link), [Magic Mirror](https://editor.p5js.org/kurtqian2002/sketches/RbzHrAWH-)
 * Minglu -- [Blog](https://www.notion.so/09-An-alternative-reality2-2a02233dd55a80efb862e5df5a8262da), [Dynamic Composition](https://editor.p5js.org/mz4281/sketches/MH4H9s4cj)
+* Jaye -- [Blog] (https://jiayudu.com/icm2025) , [Non-Linear Touch] (https://editor.p5js.org/itsJayeee/sketches/DimziyG-M)
 
 
 # Week 8
