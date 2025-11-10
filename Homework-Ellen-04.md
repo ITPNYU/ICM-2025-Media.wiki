@@ -12,7 +12,7 @@
 - [About Our Section](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#about-our-section)
 - [Week 8 • Oct 27 • Images, Pixels, Color](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-8--oct-27--images-pixels-color)
 - [Week 9 • Nov 3 • Video and Pose Estimation](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-9--nov-3--video-and-pose-estimation)
-- [Week 10 • Nov 10 • Sound Synthesis]()
+- [Week 10 • Nov 10 • Sound Synthesis](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-10--nov-10--sound-synthesis)
 - Week 11 • Nov 17 • Data of Sound, Texts, APIs
 - Week 12 • Nov 24 • Final Project Proposals
 - Week 13 • Dec 1 • Final Project User Testing
