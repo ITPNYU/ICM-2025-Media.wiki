@@ -3,7 +3,7 @@ ICM Section 05 • Mond
 - [Week 1 - 7 • Code](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-John-Henry-05)
 - [Week 8 • Oct 27 • Pixels: Pixels as Data](#week-8--oct-27--pixels-pixels-as-data)
 - [Week 9 • Nov 3 • Video](#week-9--nov-3--video)
-- [Week 10 • Nov 10 • Sound Analysis]()
+- [Week 10 • Nov 10 • Sound Analysis](#week-10-nov-10--sound-analysis)
 <!-- - [Week 11 Sound Synthesis](#week-11-sound-synthesis)
 - [Week 12 Text Data](#week-12-text-data)
 - [Week 13 prototype presentation](#week-13-prototype-presentation)
@@ -55,8 +55,11 @@ from Ellen
 
 - CREATE/EXPLORE •
 
-  - Consult the Sound: Analysis - syllabus resources
-  - Two week project: Create an audio experience using the sound library. Create a blog post documenting your work. For next week be prepared to show and discuss your progress.
+  - Two week project:
+  - Consult the syllabus resources
+    - [Sound: Analysis](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/03_sound.md)
+    - [Sound: Synthesis](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/04_sound.md)
+  - Create an audio experience using the sound library. Create a blog post documenting your work. For next week be prepared to show and discuss your progress.
 
 - Submit your assignment on [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7).
 
