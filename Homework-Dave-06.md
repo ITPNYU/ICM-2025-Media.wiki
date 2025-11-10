@@ -17,10 +17,40 @@
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1oCVKu6nsLAJEb2nHztOT0GaDK_oUpr8K/edit?usp=sharing&ouid=110035045052208042001&rtpof=true&sd=true).
    - Listen to [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM) and then [train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and [upload it here](https://drive.google.com/drive/folders/1Bj3YR-3N0pdVw43Rxz9zStqzrL3GQ38N?usp=sharing).
-   - Work in pairs. Due in 2 weeks. Create a 60s piece of music where music is any organization of sound with the capacity for narrative. No visuals. Just sound.
-      - What parameters of sound are you working with? Texture, rhythm, melody, something else?
-      - Prepare 2-5 words to describe the sound as it progresses over the 60s. What is the narrative? (Can be abstract.)
-      - Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+
+ - Work in pairs. Due next week. 
+    - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+    - If you use noise() or random(), use noiseSeed(0) and randomSeed(0) so you generate the same series of numbers each time you run the sketch.
+    - If the change happens through user interaction, plan out the interaction ahead of time so the change is both intentional and repeatable. We will experience each project 2x.
+
+    - OPTION 1: Build a web-based musical instrument in P5
+        - Choose several samples that will make up the sounds from the instrument. See Dave's [Class Notes](https://colonelpanix.notion.site/ICM-Code-Week-10-Sound-Module-Review-p5Sound-1371fa2e49d980fd9b74f284c0356062) for sound resources.
+        - Optionally include the P5 Sound Synthesizer functionality within your instrument to create your own sounds.
+        - Consider how the user will interact with the instrument and the visual feedback they will receive when triggering sounds.
+        - Prepare 1-3 words to describe the piece. Listen to what you've made. Adjust your words. 
+        - Ideas for what you could do:
+            - Take a look at some of the following examples for inspiration:
+            [Groove Pizza](https://apps.musedlab.org/groovepizza/?source=pub&museid=WD1fwrT2x&show-grid=true&multi-lock=&brainpop=false&midimap=&)
+            [Blob Opera](https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw?hl=en&cp=e30.)
+            [Incredibox](https://www.incredibox.com/demo/)
+            [Plink](https://dinahmoelabs.com/plink/)
+            [Tones](https://www.tones.fm/tones/calm)
+            - In addition to playing different samples, try implementing notes in a scale by changing the playback rate of your sample using pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
+
+
+   - OPTION 2: Build a 60s algorithmic sound composition. 
+        - You can use samples, looping and interaction, but be sure to incorporate an algorithmic component to your composition. 
+        - Visuals are OK, but if a significant part of your assignment is visuals, you should have scheduled changes occur throughout the piece that correspond to the sounds that we hear.
+        - Prepare 1-3 words to describe the piece. Listen to what you've made. Adjust your words. 
+        - Ideas for what you could do:
+            - Design a melody using [this process](https://www.edmprod.com/ultimate-melody-guide/) and figure out an algorithmic way to generate it.
+            - Record bits of spoken word and loop them to create music. See [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
+            - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
+            - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
+            - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.
+            - DO NOT simply mix existing sound files together. Discover something that you can't do using audio software by designing your own algorithm.    
+
+
 
 * READ AND WATCH:
    * [Watch: Notes and Neurons: In Search of the Common Chorus](https://www.youtube.com/watch?v=S0kCUss0g9Q&t=0s)
