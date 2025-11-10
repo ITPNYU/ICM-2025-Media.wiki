@@ -16,7 +16,7 @@ ICM Section 05 • Mond
 
 </summary>
 
-### [Week 10 Slides]()
+### [Week 10 Slides](https://docs.google.com/presentation/d/1rdBNeS8l7LWBbfPzMPOM7dcxBYK6qL9ZVA6vG1y7WWQ/edit?slide=id.p#slide=id.p)
 
 ### Resources
 
@@ -36,7 +36,7 @@ ICM Section 05 • Mond
 
 **Other Resources**
 
-from Ellen
+[from Ellen](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04)
 
 - [What Does Sound Look Like?](https://www.npr.org/2014/04/09/300563606/what-does-sound-look-like) | [1.1 What is Sound?](http://musicandcomputersbook.com/chapter1/01_01.php) | [1.2 Amplitude](http://musicandcomputersbook.com/chapter1/01_02.php) | [1.3 Frequency, Pitch and Intervals](http://musicandcomputersbook.com/chapter1/01_03.php)
 - [But what is the Fourier Transform? A visual introduction](https://www.youtube.com/watch?v=spUNpyF58BY) by 3Blue1Brown
@@ -49,7 +49,8 @@ from Ellen
   - p5.FFT [Waveform](https://editor.p5js.org/enickles/sketches/FQoj-VOt8) | [Analyze](https://editor.p5js.org/enickles/sketches/kI2Md3b8e)
 - Media sources (credit the creators): [Orchestral Sample Library](http://virtualplaying.com/virtual-playing-orchestra/) | [Another Orchestral Sample Library](https://github.com/sgossner/VSCO-2-CE) | [Free Music Archive](https://freemusicarchive.org/) | [Freesound](https://freesound.org/) | [BBC Sound Effects](http://bbcsfx.acropolis.org.uk/) | [Sound of Picture](https://www.soundofpicture.com/) | Routing computer sound with [Blackhole](https://github.com/ExistentialAudio/BlackHole) | Record or generate your own!
 - Tools: [Audacity](https://www.audacityteam.org/) for audio editing | [media.io](https://www.media.io/) for converting media files
-- Possible inspiration: [Visualizing Music with p5.js](https://therewasaguy.github.io/p5-music-viz/) | [Patatap](https://patatap.com/) | [Typatone](https://typatone.com/) | [Singing Swan Tutorial](https://bytesizecoding.com/f/singing-swan-tutorial-using-p5js-bezier-curve-and-sound?blogcategory=p5.js) | [Chrome Music Lab](https://musiclab.chromeexperiments.com/Experiments) | [Bloom: 10 Worlds app](https://www.youtube.com/watch?v=rGAUQmfV6w4)
+- Possible inspiration: [Patatap](https://patatap.com/) | [Typatone](https://typatone.com/) | [Chrome Music Lab](https://musiclab.chromeexperiments.com/Experiments)
+<!-- - Possible inspiration: [Visualizing Music with p5.js](https://therewasaguy.github.io/p5-music-viz/) | [Patatap](https://patatap.com/) | [Typatone](https://typatone.com/) | [Singing Swan Tutorial](https://bytesizecoding.com/f/singing-swan-tutorial-using-p5js-bezier-curve-and-sound?blogcategory=p5.js) | [Chrome Music Lab](https://musiclab.chromeexperiments.com/Experiments) | [Bloom: 10 Worlds app](https://www.youtube.com/watch?v=rGAUQmfV6w4) -->
 
 ### Assignment due the night before our next class:
 
