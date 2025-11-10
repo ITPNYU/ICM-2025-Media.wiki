@@ -12,7 +12,7 @@
 - [About Our Section](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#about-our-section)
 - [Week 8 • Oct 27 • Images, Pixels, Color](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-8--oct-27--images-pixels-color)
 - [Week 9 • Nov 3 • Video and Pose Estimation](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-9--nov-3--video-and-pose-estimation)
-- Week 10 • Nov 10 • Sound Synthesis
+- [Week 10 • Nov 10 • Sound Synthesis]()
 - Week 11 • Nov 17 • Data of Sound, Texts, APIs
 - Week 12 • Nov 24 • Final Project Proposals
 - Week 13 • Dec 1 • Final Project User Testing
@@ -497,3 +497,161 @@ Thanks to [IMA Intro to ML for the Arts (Fall
   on sound
   ([code](https://github.com/CodingTrain/website/tree/main/Tutorials/P5JS/p5.js_sound))
   ~90min
+
+## Week 10 • Nov 10 • Sound Synthesis
+
+### In class
+
+- Share homework
+- Quick survey for next week
+- Mic input
+- Sound output (samples and oscillators)
+- Making notes
+- Timing and patterns
+- Related projects
+
+### Resources
+
+- [Syllabus
+  Resources](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/04_sound.md)
+- [What Is an Oscillator in Music?](https://www.youtube.com/watch?v=Jr4y_9FIZ2E)
+- [The Math Behind Music and Sound
+  Synthesis](https://www.youtube.com/watch?v=Y7TesKMSE74)
+- Media resources
+  - Record or generate your own!
+    - [Orchestral Sample Library](http://virtualplaying.com/virtual-playing-orchestra/)
+    - [Another Orchestral Sample Library](https://github.com/sgossner/VSCO-2-CE)
+    - [Free Music Archive](https://freemusicarchive.org/)
+    - [Freesound](https://freesound.org/)
+    - [BBC Sound Effects](https://sound-effects.bbcrewind.co.uk/)
+    - [Sound of Picture](https://www.soundofpicture.com/)
+    - [Blackhole](https://github.com/ExistentialAudio/BlackHole) for routing computer sound
+  - [Supported media type and
+    formats](https://developer.mozilla.org/en-US/docs/Web/Media/Formats)
+  - [Audacity](https://www.audacityteam.org/) for audio editing (free)
+
+### Examples
+
+</details>
+
+<details>
+
+<summary>p5 examples</summary>
+
+- Mic input
+  - [Visualize mic level](https://editor.p5js.org/enickles/sketches/WKa4lyVcX)
+  - [Record and loop](https://editor.p5js.org/cassie/sketches/sPljTnaPI)
+- Sound output
+  - [Getting started with sound files](https://editor.p5js.org/enickles/sketches/TfxTWRTDc)
+  - [Multiple files](https://editor.p5js.org/enickles/sketches/-nSFwT1bv)
+  - [Oscillator](https://editor.p5js.org/enickles/sketches/HrCLsnpB3)
+- Making notes
+  - [Pitch slider](https://editor.p5js.org/enickles/sketches/B1c6Sdxx4) (out
+    of tune)
+  - [Note ratios for C major](https://editor.p5js.org/enickles/sketches/sObKGkd8r)
+  - [Multiple musical
+    scales](https://editor.p5js.org/enickles/sketches/aZ3CDHMoq)
+  - [Melody with steps and
+    leaps](https://editor.p5js.org/enickles/sketches/DHRMm7rTe)
+  - [Random diatonic chords](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
+- Timing and patterns
+  - [MIDI sequencer](https://editor.p5js.org/enickles/sketches/BVsb4QTFj)
+  - [Modulo drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
+  - [Loopy drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
+  - [Random sample sequencer](https://editor.p5js.org/enickles/sketches/FODaYyGa9)
+  - [Polyrhythm sequencer](https://editor.p5js.org/enickles/sketches/SPoE-xaBG)
+  - [Granular synthesis](https://editor.p5js.org/enickles/sketches/PoH3QwsI_)
+  - [Geometry as rhythm](https://editor.p5js.org/enickles/sketches/xWgVGAsge) ([related video](https://www.youtube.com/watch?v=MwKtgDNyGYk))
+
+</details>
+
+
+<details>
+
+<summary>Related projects</summary>
+
+- Articles / podcasts
+  - [Sonic Alchemy: Exploring the Art of Generative Sound](https://unitlondon.com/voices/sonic-alchemy/)
+  - [Music Is More Than Just
+    Sound](https://www.nytimes.com/2024/04/25/arts/design/san-francisco-museum-sound.html?smid=nytcore-ios-share&referringSource=articleShare&sgrp=c-cb)*
+  - [NYTimes Magazine Sonic
+    Voyages](https://podcasts.apple.com/us/podcast/nytmag-sonic-voyages/id1436761916)
+    (Listen to laughing rats in NY!) [browser
+    version](https://www.nytimes.com/interactive/2018/09/21/magazine/voyages-travel-sounds-from-the-world.html)*
+  - [Can Brown Noise Turn Off Your
+    Brain?](https://www.nytimes.com/interactive/2022/09/23/well/mind/brown-noise.html)*
+  - [The Handbook for Sonic
+    Happiness](https://podcasts.apple.com/us/podcast/the-happiness-lab-with-dr-laurie-santos/id1474245040?i=1000580459788)
+  - [Writing Music in Light](https://interlude.hk/writing-music-light/)
+  - *Free NYTimes subscription via [NYU](https://guides.nyu.edu/blog/NYU-Libraries-Launches-Free-Access-to-New-York-Times-and-Wall-Street-Journal)
+- [jazz.computer](http://jazz.computer/) by Yotam Mann and Sarah Rothberg
+- [Plink](https://plink.in/) by DinahMo
+- [Patatap](https://patatap.com/) and [Typatone](https://typatone.com/) by
+  Jonathan Brandel
+- [Music Eclipticalis](https://eclipticalis.brianfoo.com/) by Brian Foo
+- [Troupe-like in p5.js](https://editor.p5js.org/cassie/sketches/YZHxZ9ffl)  by
+  Cassie Tarakajian
+- ...based on [Trope app](https://generativemusic.com/trope.html) by Brian Eno
+  and Peter Chilvers
+- [Symphonies of the
+  Planets](https://symphonies-of-the-planets.parkjoohyun.com/) by Joohyun Park
+- [Chrome Music Lab](https://musiclab.chromeexperiments.com/Experiments)
+- Pose estimation-related
+  - [Sidewalk Orchestra](https://www.youtube.com/watch?v=Sz0IXDZDiWc) by
+    Cristobal Valenzuela
+  - [Code Music](https://codepen.io/teropa/full/QxLrMp) by Tero Parviainen
+  - [Semi-Conductor](https://semiconductor.withgoogle.com/) by Google Creative
+    Lab
+  - [Sampler](https://experiments.withgoogle.com/sampler) and [BodySynth](https://experiments.withgoogle.com/body-synth) by Use All Five &
+    Google Creative Lab
+  - [Mouth-Controlled Synthesizer with
+    FaceMesh](https://www.instagram.com/p/C41i1VQsfs0/) by Jack B. Du.
+    [code](https://editor.p5js.org/jackbdu/full/lNFGj9ENL)
+  - [Melody Painter with HandPose](https://www.instagram.com/p/C4WozrtsZ4r/) by
+    Jack B. Du. [code](https://editor.p5js.org/jackbdu/full/jIvzImJMb)
+- [BodyMouth](https://www.bodymouth.com/) by Kat Mustatea
+- [Imogen Heap: NPR Music Tiny Desk Concert](https://www.youtube.com/watch?v=3QtklTXbKUQ)
+
+</details>
+
+### Assignment due the night before our next class
+
+- PRACTICE • [Week 10 Worksheet](https://docs.google.com/document/d/1m-r7k4893VaUwYMBKPVa4KSozvVyBGVjKpML0jCkwoQ/edit?tab=t.0) - last one!
+- COMPOSE • Create a 30-60s sound composition or generative music system. Option
+  to work with partner. No visuals. Just sound. Some ideas to get started:
+  - Design a melody using [this
+    process](https://www.edmprod.com/ultimate-melody-guide/) and figure out an
+    algorithmic way to generate it. Or, [How Generative Music
+    Works](https://teropa.info/loop/#/title) by Tero Parviainen.
+  - Record bits of spoken word and loop them to create music. See "Record and
+    loop" example above. [Why repeating words sound like music to your
+    brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion).
+  - Use sound samples and manipulate their playback rate to control pitch
+    instead of the oscillator.
+  - Try implementing a different scale with different pitch ratios. [More about
+    scales](https://en.wikipedia.org/wiki/Scale_(music)) and [Music Theory: The
+    TL;DR Version 2022](https://www.edmprod.com/music-theory/).
+  - Play with Timbre and make use of p5 Sound's [post-processing
+    features](https://p5js.org/reference/p5.sound/): Delay, Filter,
+    Reverb, Convolver, etc.
+  - Maybe the composition tells a [symphonic story with several
+    characters](https://en.wikipedia.org/wiki/Peter_and_the_Wolf).
+  - Compose a sonic piece that is not music.
+  - Use audio navigational cues to implement a vision accessibility-feature
+    for a video game. Student example by [Kea Lia Pedersen](https://editor.p5js.org/enickles/sketches/WKVEMzoe1).
+  - Submit on [our homework form](https://forms.gle/WrB5sQN4ogA9mPqf6).
+- READ
+  - Allison Parrish's tutorial on [Text and
+    Type](https://creative-coding.decontextualize.com/text-and-type/)
+  - Review these syllabus examples and tutorials for
+    [Text](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/05_text.md)
+    and
+    [Data](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/06_data.md).
+    We'll cover a couple topics, but you might want to go further with the
+    materials posted here.
+- WATCH
+  - [Coding Train videos
+    17.9-17.11](https://www.youtube.com/watch?v=jEwAMgcCgOA&list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW&index=9)
+    on sound analysis
+    ([code](https://github.com/CodingTrain/website-archive/tree/main/Tutorials/P5JS/p5.js_sound))
+    ~36min
