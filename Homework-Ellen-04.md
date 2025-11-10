@@ -561,7 +561,7 @@ Thanks to [IMA Intro to ML for the Arts (Fall
   - [Random sample sequencer](https://editor.p5js.org/enickles/sketches/FODaYyGa9)
   - [Polyrhythm sequencer](https://editor.p5js.org/enickles/sketches/SPoE-xaBG)
   - [Granular synthesis](https://editor.p5js.org/enickles/sketches/PoH3QwsI_)
-  - [Geometry as rhythm](https://editor.p5js.org/enickles/sketches/xWgVGAsge) ([related video](https://www.youtube.com/watch?v=MwKtgDNyGYk)) ([related book online @ NYU Library](https://search.library.nyu.edu/permalink/01NYU_INST/1d6v258/alma990043831620107876))
+  - [Geometry as rhythm](https://editor.p5js.org/enickles/sketches/xWgVGAsge) ([related video](https://www.youtube.com/watch?v=MwKtgDNyGYk)) ([related book online @ NYU Library](https://search.library.nyu.edu/permalink/01NYU_INST/1d6v258/alma990070803300107871))
 
 </details>
 
