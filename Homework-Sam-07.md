@@ -145,3 +145,35 @@ With this in mind:
 - [ ] Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/02_pixels.md)
 
 </details>
+
+<details open>
+<summary>
+
+# Week 10
+
+</summary>
+
+## Outline
+* Project share
+* Introduction to sound
+
+## Links and Resources to Review
+* Review [ICM Media Week 10 Notes](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/03_sound.md)
+   * The weekly ICM notes should be reviewed
+* Videos in the [weekly notes](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/03_sound.md#video-tutorials). 
+
+### Misc Links
+
+
+### Slides and Demos
+
+* [Slides](https://docs.google.com/presentation/d/1Rnpbl3ZW5jQZAWEwYVwXi1kZgD1A2Wa6A2vRxvW_uHU/edit?usp=sharing)  
+* Demos:
+
+## Assignment
+- [ ] Work in pairs. Due Week 12 (11/25). Create an interactive music video (1-2 minutes) where music is any organization of sound with the capacity for narrative. 
+    * What parameters of sound are you working with? Texture, rhythm, melody, something else?
+    * Prepare 2-5 words to describe the sound as it progresses through time. What is the narrative? (Can be abstract.)
+    * Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+
+</details>
