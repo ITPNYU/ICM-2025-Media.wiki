@@ -169,6 +169,7 @@ With this in mind:
 
 * [Slides](https://docs.google.com/presentation/d/1Rnpbl3ZW5jQZAWEwYVwXi1kZgD1A2Wa6A2vRxvW_uHU/edit?usp=sharing)  
 * Demos:
+    * [starter code](https://editor.p5js.org/samheckle/sketches/IkXaAYuoI)
 
 ## Assignment
 - [ ] Work in pairs. Due Week 12 (11/25). Create an interactive music video (1-2 minutes) where music is any organization of sound with the capacity for narrative. 
