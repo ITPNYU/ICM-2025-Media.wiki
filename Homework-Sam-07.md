@@ -155,7 +155,7 @@ With this in mind:
 
 ## Outline
 * Project share
-* Introduction to sound
+* Introduction to [p5.sound](https://p5js.org/reference/p5.sound/)
 
 ## Links and Resources to Review
 * Review [ICM Media Week 10 Notes](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/03_sound.md)
