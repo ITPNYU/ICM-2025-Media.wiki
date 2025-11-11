@@ -18,6 +18,15 @@ ICM Section 05 • Mond
 
 ### [Week 10 Slides](https://docs.google.com/presentation/d/1rdBNeS8l7LWBbfPzMPOM7dcxBYK6qL9ZVA6vG1y7WWQ/edit?slide=id.p#slide=id.p)
 
+### nature of algorithm
+
+- [Bouncing Ball with Gravity v11](https://editor.p5js.org/jht9629-nyu/sketches/_um4LG0SL)
+  - follow the detailed derivation with the links at the bottom of the sketch
+  - breaking down and riffing on
+    - [Bouncing ball with gravity](https://editor.p5js.org/codingtrain/sketches/JTIN5dIVB)
+    - [2.1 Simulating Forces: Gravity and Wind](https://thecodingtrain.com/tracks/the-nature-of-code-2/noc/2-forces/1-gravity-and-wind)
+    - [ICM-Midterm-Jerome by yh6371](https://editor.p5js.org/yh6371/sketches/cl9-Q8POR)
+
 ### Resources
 
 - [thecodingtrain.com sound](https://thecodingtrain.com/tracks/sound/sound/1-loading-and-playing)
