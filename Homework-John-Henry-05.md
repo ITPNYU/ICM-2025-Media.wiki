@@ -26,6 +26,7 @@ ICM Section 05 • Mond
     - [Bouncing ball with gravity](https://editor.p5js.org/codingtrain/sketches/JTIN5dIVB)
     - [2.1 Simulating Forces: Gravity and Wind](https://thecodingtrain.com/tracks/the-nature-of-code-2/noc/2-forces/1-gravity-and-wind)
     - [ICM-Midterm-Jerome by yh6371](https://editor.p5js.org/yh6371/sketches/cl9-Q8POR)
+  - [going deep with Physics Libraries](https://thecodingtrain.com/tracks/physics-libraries)
 
 ### Resources
 
