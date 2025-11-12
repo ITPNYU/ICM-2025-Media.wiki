@@ -1,4 +1,12 @@
 ## Week 11
+* SHAWN'S EXAMPLES
+   - [Samples played with draw loop timing](https://editor.p5js.org/shawn/sketches/k8V0H9WBJ)
+   - [Sound recorder](https://editor.p5js.org/shawn/sketches/2kBRcJPmk)
+   - [Oscillator hearing test](https://editor.p5js.org/shawn/sketches/38ePZn_0L)
+   - [Oscillator with Envelope](https://editor.p5js.org/shawn/sketches/WP7dECIat)
+   - [DIY Oscillator](https://editor.p5js.org/shawn/sketches/rD09XNGGY)
+   - [Draw a Wave](https://editor.p5js.org/shawn/sketches/ed4KAT0Nh)
+
 * MIMI'S RESOURCES FROM CLASS:
    - [Sound Part 2](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/04_sound.md)
    - Code Examples:
@@ -17,7 +25,7 @@
       - [Les Percussions de Kouroussa](https://www.youtube.com/watch?v=BdBRuHuUhJo&ab_channel=LesPercussionsdeKouroussa)
 
 * DO:
-   - Work in pairs. Due next week. Build a 60s algorithmic sound composition. No visuals. Just sound. 
+   - Work in pairs. Due next week. Build a 60s algorithmic sound composition. 
       - You can use samples, looping and interaction, but be sure to incorporate an algorithmic component to your composition. 
       - Prepare 1-3 words to describe the piece. Listen to what you've made. Adjust your words. 
       - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
