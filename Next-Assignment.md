@@ -25,7 +25,7 @@
       - If the change happens through user interaction, plan out the interaction ahead of time so the change is both intentional and repeatable. We will experience each project 2x.
    - Ideas for what you could do:
       - Design a melody using [this process](https://www.edmprod.com/ultimate-melody-guide/) and figure out an algorithmic way to generate it. Build the melody using your own scale with custom pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
-      - Synthesize sound to play with **timbre**. Design a set of frequencies with the oscillator and/or make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.
+      - Synthesize sound to play with **timbre** like in [this project](https://editor.p5js.org/nasif-co/sketches/QRYdhD3cB) from 2024. Design a set of frequencies with the oscillator and/or make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.
       - Record bits of spoken word and loop them to create music. See [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
       - Use sound samples and [manipulate their playback rate](https://editor.p5js.org/icm4.0/sketches/mwnxfxQe5w) to control pitch instead of the oscillator.
       - **DON'T DJ** If you use sound files, manipulate it computationally. Design an algorithm to play from different cue points.   
