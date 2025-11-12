@@ -66,7 +66,7 @@
    * Reflection: Come to class prepared to talk about: What are the parameters of music discussed in the Notes and Neurons panel? 
    * Short videos and articles:
       * [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) - Focus on the last example: "But they sometimes behave so strangely."
-      * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
+      * [Solfege Tutorial](https://pianoandvoicewithbrenda.com/the-ultimate-guide-to-solfege/) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
       * Introduction to the noise() function: [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
 
 ***
