@@ -47,7 +47,9 @@
 ***
 ## Week 10
 * RESOURCES FROM CLASS:
-   -
+   - [FFT with Mic input](https://editor.p5js.org/shawn/sketches/nzJU78ess)
+   - [Cue's](https://editor.p5js.org/shawn/sketches/YydWoITem)
+   - [Scubbing](https://editor.p5js.org/shawn/sketches/m7VK4wb4M)
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1BnDmnRNUiYtFgYlQGkfi-rnxNQdXQGqo/edit#heading=h.gjdgxs).
