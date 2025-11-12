@@ -101,7 +101,7 @@
 * Kurt -- [Pixels](https://www.notion.so/W9-2a21cbe4702a80cc8040f6ad884e5ebf?source=copy_link), [Magic Mirror](https://editor.p5js.org/kurtqian2002/sketches/RbzHrAWH-)
 * Minglu -- [Blog](https://www.notion.so/09-An-alternative-reality2-2a02233dd55a80efb862e5df5a8262da), [Dynamic Composition](https://editor.p5js.org/mz4281/sketches/MH4H9s4cj)
 * Jaye -- [Blog](https://jiayudu.com/icm2025) , [Non-Linear Touch](https://editor.p5js.org/itsJayeee/sketches/DimziyG-M)
-
+* jeremy -- [Blog](https://github.com/xelsed/ITP-ICMhw/blob/main/README.md} , [Eye2EYE] (https://editor.p5js.org/xelsed/sketches/CqTd20CIU)
 
 # Week 8
 * RESOURCES FROM CLASS:
