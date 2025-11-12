@@ -1,3 +1,6 @@
+## Weel 11
+[Class Notes](https://colonelpanix.notion.site/ICM-Code-Week-11-Midi-and-P5-Play-2a91fa2e49d980b8a20edcee9eb29724?source=copy_link)
+
 ## Week 10 (HW Due Nov 12)
 
 * RESOURCES FROM CLASS:
