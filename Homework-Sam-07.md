@@ -163,13 +163,19 @@ With this in mind:
 * Videos in the [weekly notes](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/03_sound.md#video-tutorials). 
 
 ### Misc Links
+![sound wave types](https://kagi.com/proxy/OIP.AlSmVC48yzuqvvXR8o9DaQHaE0?c=3SgynE8ofVcfX71I7M3hSy7-8GsGNVaWMLYt1IFzJZVqcJktBiuiFxLZ6o96Hciwbp8z9srTfWLGBXNIqhYaralmxrMCzzTC2j_um87pGt6MGLlCYs_XGPWu7RxKa7a6)
 
+* [musical notes mapped to frequencies](https://mixbutton.com/music-tools/frequency-and-pitch/music-note-to-frequency-chart#1st)
 
 ### Slides and Demos
 
 * [Slides](https://docs.google.com/presentation/d/1Rnpbl3ZW5jQZAWEwYVwXi1kZgD1A2Wa6A2vRxvW_uHU/edit?usp=sharing)  
 * Demos:
     * [starter code](https://editor.p5js.org/samheckle/sketches/IkXaAYuoI)
+    * [uploading sound files](https://editor.p5js.org/samheckle/sketches/OElApaetB)
+    * [using microphone input](https://editor.p5js.org/samheckle/sketches/4Uq_2N1W-)
+        * [mic + waveform](https://editor.p5js.org/samheckle/sketches/CiXRWaklk)
+    * [creating sound with osc](https://editor.p5js.org/samheckle/sketches/OBpo6r7Jv)
 
 ## Assignment
 - [ ] Work in pairs. Due Week 12 (11/25). Create an interactive music video (1-2 minutes) where music is any organization of sound with the capacity for narrative. 
