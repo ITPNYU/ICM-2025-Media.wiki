@@ -10,8 +10,9 @@
       - [Record and Loop Mic Samples](https://editor.p5js.org/icm4.0/sketches/8-VXVgaJO)
    - Listening Examples
       - [Doe-a-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM)
-      - [Thai Weightlifter X Space Odyssey](https://drive.google.com/file/d/1NIHbO7qBAcAfeoInTJ8YYEhoIG54858d/view)
       - [It's a hard rain a gonna fallin'](https://www.youtube.com/watch?v=T5al0HmR4to)
+      - [Golden - K-POP Demon Hunters](https://www.youtube.com/watch?v=yebNIHKAC4A)
+      - [Thai Weightlifter X Space Odyssey](https://drive.google.com/file/d/1NIHbO7qBAcAfeoInTJ8YYEhoIG54858d/view)
       - [O mio caro babbino](https://www.youtube.com/watch?v=RxZSP1Dc78Q&feature=youtu.be&t=50)
       - [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk&ab_channel=PDXPercussionGroup)
       - [Les Percussions de Kouroussa](https://www.youtube.com/watch?v=BdBRuHuUhJo&ab_channel=LesPercussionsdeKouroussa)
