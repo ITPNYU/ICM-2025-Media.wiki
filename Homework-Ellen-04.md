@@ -710,6 +710,10 @@ Thanks to [IMA Intro to ML for the Arts (Fall
 
 <summary>p5 examples</summary>
 
+- Font examples
+  - [example Google Font as uploaded file](https://editor.p5js.org/enickles/sketches/ioD85-ic3)
+  - [example Google Font from embed code](https://editor.p5js.org/enickles/sketches/B4KN911n9)
+  - [array of Google fonts from embed code](https://editor.p5js.org/enickles/sketches/CpEv5bxJl)
 - [Array vs string](https://editor.p5js.org/enickles/sketches/JV2Lbl04P)
 - [Dancing characters](https://editor.p5js.org/enickles/sketches/C0VBch8Hr)
 - [Random story
