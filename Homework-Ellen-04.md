@@ -655,3 +655,246 @@ Thanks to [IMA Intro to ML for the Arts (Fall
     on sound analysis
     ([code](https://github.com/CodingTrain/website-archive/tree/main/Tutorials/P5JS/p5.js_sound))
     ~36min
+
+## Week 11 • Nov 17 • Data of Sound, Text, APIs
+
+### In class
+
+- Listen to homework
+- Data
+  - of Sound
+  - of Text
+  - as JSON
+  - from API
+- Final project overview
+
+### Resources and Examples
+
+#### Sound
+
+<details>
+
+<summary>Resources, p5 examples, and related projects</summary>
+
+- Resources
+  - [p5 Sound Library Reference](https://p5js.org/reference/p5.sound/)
+- p5 examples
+  - [Amplitude of sample](https://editor.p5js.org/enickles/sketches/7CCdaVc5O)
+  - [FFT Waveform](https://editor.p5js.org/enickles/sketches/KEZg02N0b)
+  - [FFT Analyze](https://editor.p5js.org/enickles/sketches/TNwoV_xYJ)
+  - [p5 audio visualization
+    collection](https://editor.p5js.org/fakebrianho/collections/VAjy6sCxW) by Brian Ho (Low Res)
+- Related projects
+  - [Visualizing Music with p5.js](https://therewasaguy.github.io/p5-music-viz/)
+  - [Pink Trombone](https://imaginary.github.io/pink-trombone/)
+
+</details>
+
+#### Text
+
+<details>
+
+<summary>Resources</summary>
+
+- [Syllabus
+    resources](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/05_text.md)
+- Font resources
+  - [Use Google Web
+    Fonts in p5](https://github.com/processing/p5.js/wiki/Drawing-Text-Using-Web-Fonts)
+  - [Load custom fonts to p5](https://github.com/processing/p5.js/wiki/How-to-load-custom-fonts-to-p5.js-web-editor)
+  - [Font Squirrel: Free Font Utopia](https://www.fontsquirrel.com/)
+ 
+</details>
+
+<details>
+
+<summary>p5 examples</summary>
+
+- [Array vs string](https://editor.p5js.org/enickles/sketches/JV2Lbl04P)
+- [Dancing characters](https://editor.p5js.org/enickles/sketches/C0VBch8Hr)
+- [Random story
+    starters](https://editor.p5js.org/enickles/sketches/RYUtugpGH)
+- [Draw with lines from a
+    poem](https://editor.p5js.org/enickles/sketches/PdtF99FVE)
+- [Word and keyword
+    count](https://editor.p5js.org/enickles/sketches/fDwMQxDAe)
+- [Draw one word at a
+    time](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd)
+- [Work with text outline](https://editor.p5js.org/enickles/sketches/Z-Nql-gQ-)
+- Carrie Wang's [Scrolling Text and Drawing the Text
+    Array](https://carriesijiawang.com/3cc/)
+- Allison Parrish's [Interactive Type
+    Examples](http://comptypo.decontextualize.com/public/interactive-demos.html)
+- Generative Design [P.3. Type
+      Examples](http://www.generative-gestaltung.de/2/)
+
+</details>
+
+<details>
+
+<summary>Related projects</summary>
+
+- [Programming Design Systems: Typography](http://printingcode.runemadsen.com/lecture-typography/) by Rune Madsen
+- [Space Type Generator](https://spacetypegenerator.com/)
+- [Phase](https://www.eliashanzer.com/phase/) by Elias Hanzer | [related
+  article](https://www.itsnicethat.com/articles/elias-hanzer-phase-variable-font-graphic-design-280119)
+- [Type + Code Series](http://www.yeoahn.com/typecode/) by Yeohyun Ahn
+- [Generative
+  Typography course](https://github.com/spacetypeco/generative-typography-SU20) and
+  [student gallery](https://generativetype.com/) by Lynne Yun (ITP alum) and Kevin Yeh
+- [Generative Typography](https://zewang.info/Generative-Typography) by Ze Wang
+- [DIA](https://dia.tv/)
+- [the html review](https://thehtml.review/)
+- [Type Dynamics](https://www.designboom.com/design/typedynamics-by-jurriaan-schroferlust-12-24-2013/) by Lust
+- [Text Rain](http://camilleutterback.com/projects/text-rain/) by Romy Achituv & Camille Utterback
+- [Legible City](https://www.jeffreyshawcompendium.com/portfolio/legible-city/) by Jeffrey Shaw and Dirk
+    Groeneveld
+- [How to Make a Dadaist
+    Poem](https://www.writing.upenn.edu/~afilreis/88v/tzara.html)
+- [Generative Word Games](https://hyperallergic.com/172995/the-oulipo-groups-generative-word-games/) by The Oulipo Group
+- [Writing with the Machine](https://vimeo.com/232545219) with Robin Sloan
+- [Google Experiments AI + Writing
+    Collection](https://experiments.withgoogle.com/collection/aiwriting)
+
+</details>
+
+#### Data & APIs
+
+<details>
+
+<summary>Resources</summary>
+
+- [Syllabus
+    resources](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/06_data.md)
+- JSON resources
+  - [Working with
+    JSON](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON)
+  - [JSON Formatter Chrome
+    Extension](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en)
+  - [Formatting and Validating
+    JSON](https://jsonformatter.curiousconcept.com/#)
+  - [Coding Train Intro to Data and
+    APIs](https://www.youtube.com/watch?v=rJaXOFfwGVw&feature=youtu.be&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
+      (includes working with Wordnik, NYTimes, Giphy, and Wikipedia APIs)
+- Data sources
+  - You!
+  - [Static Corpora](https://github.com/dariusk/corpora/tree/master/data)
+  - [Public APIs](https://github.com/public-apis/public-apis)
+  - [NYC OpenData](https://opendata.cityofnewyork.us/) | [Project
+    Gallery](https://opendata.cityofnewyork.us/projects/)
+
+</details>
+
+<details>
+
+<summary>p5 examples</summary>
+
+- [JavaScript Object Literal vs JSON Data
+    Format](https://editor.p5js.org/enickles/sketches/k0ZvSpRjX)
+- [JSON Data File
+    example](https://editor.p5js.org/enickles/sketches/YOJHeF6Tk)
+- Querying an API: [Visualize temperature from Open
+      Weather](https://editor.p5js.org/enickles/sketches/hzYSCrmjq)
+
+</details>
+
+<details>
+
+<summary>Related projects</summary>
+
+- [IMG_0001](https://walzr.com/IMG_0001) by Riley Walz
+- [YouTime](https://cpage275.github.io/youtube-timer/) by Callie Page
+  [documentation](https://calliepage.com/projects/youtime)
+- [Shirley Wu](https://shirleywu.studio/)
+- [Jason Snell](https://www.primary-assembly.com/)
+- [Letter Frequency](https://ja-beta.github.io/letter-frequency/) by Jasmine
+  Nackash
+- [The Library of Missing
+  Datasets](https://mimionuoha.com/the-library-of-missing-datasets)  by Mimi
+    Onuoha
+- [We Need
+  Us](https://blog.ted.com/data-becomes-art-in-julie-freemans-we-need-us/)  by
+  Julie Freeman
+- [Listen to Wikipedia](http://listen.hatnote.com/) by Stephen LaPorte and
+  Mahmoud Hashemi
+- [See, also: Our favorite visualizations built on Wikipedia
+    data](https://seealso.org/) curated by Hatnote
+- [Numbers Series: performance and sound
+  installations](https://blacksoundart.com/work#/numbers-station-series/) by Mendi
+  and Keith Obadike (related [Reading the Numbers of
+    Stop-and-Frisk](https://hyperallergic.com/237694/reading-the-numbers-of-stop-and-frisk/))
+- [Smoke and Mirrors: Methane Data x Big Oil Ads since the first Earth
+  Day](https://beatiewolfe.com/smoke-and-mirrors) by Beatie Wolfe
+- [MethaneSAT](https://www.methanesat.org/)
+- [Climate Stripes](https://showyourstripes.info/b) by Ed Hawkins
+- [Air Quality Stripes](https://airqualitystripes.info)
+- [The True Colors of America’s Political Spectrum Are Gray and
+    Green](https://www.nytimes.com/interactive/2020/09/02/upshot/america-political-spectrum.html?smid=ig-nytimes&crl8_id=df46973f-1c4b-49ab-a8c6-0b6b035569f9)*
+- [Dear Data](http://giorgialupi.com/dear-data) by Giorgia Lupi and Stefanie
+    Posavec
+- [Sleep Drawings](https://www.lauriefrick.com/sleepdrawings) by Laurie
+    Frick
+- [Heartmonic](https://www.thelisapark.com/work/heartmonic) and [Eunoia (Version 2)](https://www.thelisapark.com/work/eunoia2) by
+    [Lisa Park](https://www.thelisapark.com/)
+- [The Data Garden Project Gallery (of p5
+  sketches)](https://www.datagardenproject.com/gallery)
+- [Visual Essays](https://pudding.cool/) by The Pudding
+- [45 Ways to Communicate Two
+    Quantities](https://rockcontent.com/blog/45-ways-to-communicate-two-quantities/)
+- *Free NYTimes subscription via
+    [NYU](https://guides.nyu.edu/blog/NYU-Libraries-Launches-Free-Access-to-New-York-Times-and-Wall-Street-Journal)
+
+</details>
+
+### Final Project Assignment
+
+- DESCRIPTION
+  - Your final project is an open-ended creative project that builds off or is
+    inspired by the concepts in this class. It is also an opportunity to push
+    your abilities to produce something that utilizes what you have learned. The
+    final project includes:
+    - presenting a proposal to our class in Week 12,
+    - user testing a prototype of the project with our class in Week 13,
+    - and documenting your project in a blog post (or Notion, Google Doc, etc.)
+      including your code contributions to the project, when the project is
+      shared during final presentations in Week 14.
+  - **Focus on concept** - There is no requirement to use a particular aspect of programming. Focus on an idea that excites you and choose the best programming concepts and tools to help you realize it.
+  - **Build or Create Anew** - You can take something you’ve already made and
+    develop it further or create something entirely new.
+  - Final projects can be one part of a larger project integrated with a
+    different class.
+  - **Option to Collaborate** - Final projects can be collaborations with anyone
+    in any class. Group projects are welcome and encouraged! It is expected that
+    everyone will contribute and document their own code to the project.
+  - **Scope** - It’s okay to keep things simple and small in scope. For example,
+    if your project idea is a big one, document the larger idea and implement
+    (and document) a smaller piece of it.
+  - **Audience** - Also consider making a final project for a small audience
+    such as our class or for a single person like a family member, friend, or
+    yourself as a way to focus your idea and design process.
+- EXAMPLES from ITP/IMA/Low Res [Spring Show
+  2020](https://itp.nyu.edu/shows/spring2020/projects/) | [Winter Show
+  2020](https://itp.nyu.edu/shows/winter2020/projects/) | [Spring Show
+  2021](https://itp.nyu.edu/shows/spring2021/project-directory/)
+
+### Assignment due at the start of our next class
+
+- FINAL PROJECT PROPOSAL
+  - PART 1 • Research your project and collect some notes, such as:
+    - **Inspirations** • How did you become interested in this idea? quotes,
+      photographs, products, projects, people, music, political events, social
+      ills
+    - **Source material** • Drawings, images, videos, sounds, text
+    - **Code** • Your own sketches and/or other people's sketches
+    - **Ideas for title** • And maybe a 1-sentence description?
+    - **Context** • What is the story? Who's it for? How will people experience
+      it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is
+      it to provoke something?
+    - **Questions for your classmates** • What are you unsure of, conceptually
+      and technically? On what aspect(s) would you like feedback?
+  - PART 2 • Add [two (2) to three (3) slides to this
+    deck](https://docs.google.com/presentation/d/1oEikYhF1pH_HWj-7Cs8voab-6iYAEWMhC9nXTB1pEH0/edit?slide=id.p#slide=id.p)
+    to share your proposal. Consider using the list above as an outline to
+    illustrate what’s in your head(s), e.g. include some keywords, images, or
+    embed video, etc. Everyone will a few minutes each to share in our next
+    class.
