@@ -3,9 +3,12 @@
 - [P5 Play Topics](https://colonelpanix.notion.site/P5-Play-2025-1bc1fa2e49d980d78f33e1ccda0565af?pvs=74)
 - [IMA Tutorial for Platform Game](https://colonelpanix.notion.site/IMA-Game-Development-Concepts-Fall-2025-2a91fa2e49d98110a6d5dd0ea9795a09)
 
-READ AND WATCH:
+READ AND WATCH: 3 Tutorial Videos for Text Manipulation
 
-- [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md#tutorials)
+- [JavaScript String Object](https://www.youtube.com/watch?v=DcoAjEZYies&list=PLRqwX-V7Uu6aoeLx_mWfz6XwtFaD9SkVX&index=5)
+- [Text Analysis and Word Counting](https://www.youtube.com/watch?v=tE-ZYXU8A8U)
+- [Introduction to Markov Chains and Ngrams](https://www.youtube.com/watch?v=v4kL0OHuxXs)
+
 
 Homework Links
   Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
