@@ -7,6 +7,7 @@
    - [Display Strings](https://editor.p5js.org/icm4.0/sketches/Bx95ZWp2z)
    - [Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) | [Text Samples](https://drive.google.com/drive/folders/11CFgDQy2kaVU-VzTbNnmZjMqIVT1Im-m?usp=sharing)
    - [Count Words](https://editor.p5js.org/icm4.0/sketches/-mE9aOLiU)
+   - [Are pop lyrics getting more repetitive?](https://pudding.cool/2017/05/song-repetition/)
 
 * READ AND WATCH:
    - Before you read: Spend some time looking at the [Random Word Scramble](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd) and try and formulate your own theory about how to improve the algorithm to be better at generating "sensical" sequences of words.
@@ -21,8 +22,8 @@
    - Extra: [Next Gen ml5 Examples](https://editor.p5js.org/ml5/collections/pUzWMkdmE) | [Documentation](https://github.com/ml5js/ml5-next-gen/blob/main/documentation.md)
 
 * ADDITIONAL RESOURCES
-   * [Comparative word frequency analysis to find unique keywords.](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md#going-further)
-   * [Tutorials on how to get data from web services.](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/06_data.md#data-apis-and-json)
+   * [Comparative word frequency analysis to find unique keywords.](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/05_text.md#going-further)
+   * [Tutorials on how to get data from web services.](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/06_data.md#data-apis-and-json)
 
 * DO:
    - [Complete this Worksheet](https://docs.google.com/document/d/1ujZtKR6skuisfF6I3qRRnVWWxj72CIJo/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
