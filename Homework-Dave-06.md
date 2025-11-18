@@ -5,9 +5,10 @@
 
 READ AND WATCH:
 
-[3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md#tutorials)
+- [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md#tutorials)
+
 Homework Links
-Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+  Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
 
 ## Week 10 (HW Due Nov 12)
 
