@@ -1,6 +1,6 @@
 ## Week 12
 
-* RESOURCES FROM CLASS:
+* MIMI's RESOURCES FROM CLASS:
    - [Text](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md)
    - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
    - [Regular Expression Builder](https://regexr.com/)
@@ -26,7 +26,7 @@
    * [Tutorials on how to get data from web services.](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/06_data.md#data-apis-and-json)
 
 * DO:
-   - [Complete this Worksheet](https://docs.google.com/document/d/1ujZtKR6skuisfF6I3qRRnVWWxj72CIJo/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
+   - [Complete this Worksheet](https://docs.google.com/document/u/0/d/17Nd3KZKmzCUuo0Ir3LtN3paSh6ucLi2C/edit?fromCopy=true&ct=2&cct=0)
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
 
 ***
