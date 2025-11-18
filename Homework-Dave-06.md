@@ -11,7 +11,7 @@ READ AND WATCH: 3 Tutorial Videos for Text Manipulation
 
 
 Homework Links
-  Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+  Marcy&Selina -- [Blog](https://www.notion.so/WEEK10-2abdb8a39391806ab8c7dd34604f3165), [O-A-A-Sketch](https://editor.p5js.org/md6434/sketches/duL8iHZK2)
 
 ## Week 10 (HW Due Nov 12)
 
