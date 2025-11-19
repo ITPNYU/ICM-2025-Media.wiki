@@ -41,6 +41,8 @@
    * nnenna & arjun -- [arjun's blog](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/icm_experiments_week-11_to_week-12-(music)), nnenna's blog; [sketch](https://arjunmakesthings.github.io/icm-2025/week-10_music-trials/index.html) (hums & drums).
    * matt & jua -- [blog](https://mattblanco.me/blog/2025/11/18/icm-2), [sketch "instrument" #1](https://editor.p5js.org/Matt-Blanco/sketches/TTxv5alR9Y) [sketch "instrument" #2](https://editor.p5js.org/Juakimmie/sketches/og3F1dhO8).
    * cody & julia -- [sound composition](https://editor.p5js.org/JuliaQi/sketches/sgz8AxUQa)
+   * Ivan & Valerie -- [Blog](https://www.notion.so/Sound-Project-by-P5-js-2ac99ad6b53c8085a21cd1cc16034512?source=copy_link), [Sketch](https://editor.p5js.org/giav2030/sketches/_v5jAQQu2)
+
 
 ***
 
