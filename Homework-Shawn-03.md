@@ -82,7 +82,7 @@
 * Richard and Minami [Blog](https://www.notion.so/ICM-11-2b0771e09b35804a9de4ffcfbba3865d), [Spatial Conductor](https://editor.p5js.org/mandm/sketches/EWl3B_upd)
 * Shentong and Yuechen [Forest Morning](https://editor.p5js.org/sy2794/sketches/vsy2rPdJ0)
 * Noora and Minglu [Sketch](https://editor.p5js.org/mz4281/sketches/e9tT6edYF), [Blog](https://www.notion.so/SYNTHESIZER-2b0400f5c18680659182c1cb773317a1)
- * Liyah and Kassia -- [Speech Recognition](https://editor.p5js.org/colemanliyah/sketches/zd1s8UiXG)
+ * Liyah and Kassia -- [Speech Recognition](https://editor.p5js.org/KassiaKang/sketches/e8qlMJdhw)
 * Jeremy [All HomeworkSolved] (https://p5jsai.com) (https://editor.p5js.org/xelsed/sketches/X_5D0IM4V) (https://editor.p5js.org/xelsed/sketches/yND2DA_-P) (https://editor.p5js.org/xelsed/sketches/X_5D0IM4V) (https://editor.p5js.org/xelsed/sketches)
 
 
