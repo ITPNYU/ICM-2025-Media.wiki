@@ -15,7 +15,7 @@ Homework Links
 
   * Olivia + Tianchen [Blog](https://sunset-timbale-4ea.notion.site/Week11-26fc4b454b2680b8b9befdb40d279027?source=copy_link), [Sketch-Nocturne](https://editor.p5js.org/tianchengong/full/GLpRwl0tA).
  * Allen + Steve [Blog](https://www.notion.so/week10-11-2aea1cbb2c33802096f4ca17580f6e0c?source=copy_link), [Do your own](https://editor.p5js.org/zl6424-oss/sketches/IGUA6CbOq), [Fart your own](https://editor.p5js.org/zl6424-oss/sketches/eIThRpQ3R).
-   * Haoyu + Bolong [Blog](https://www.notion.so/ICM-2a26b4ba34668059ba53f573f932104d?source=copy_link), [Sketch-Nocturne](https://editor.p5js.org/Wh1earn/sketches/a646SkYsk).
+ * Haoyu + Bolong [Blog](https://www.notion.so/ICM-2a26b4ba34668059ba53f573f932104d?source=copy_link), [Four Seasons](https://editor.p5js.org/Wh1earn/sketches/a646SkYsk).
 ## Week 10 (HW Due Nov 12)
 
 * RESOURCES FROM CLASS:
