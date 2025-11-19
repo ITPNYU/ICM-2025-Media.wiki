@@ -1,9 +1,9 @@
 ## Week 12
 
+* Remember no class on November 26
+
 * DAVE'S CLASS NOTES:
    - [Class Notes](https://colonelpanix.notion.site/ICM-Media-Week-12-Working-with-Text-2631fa2e49d981eeb5caf94559aed810?pvs=74)
-
-* Remember no class on November 26
 
 * RESOURCES:
    - [Text](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md)
