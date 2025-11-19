@@ -43,6 +43,8 @@
    * Cody & Julia -- [sound composition](https://editor.p5js.org/JuliaQi/sketches/sgz8AxUQa)
    * Ivan & Valerie -- [Blog](https://www.notion.so/Sound-Project-by-P5-js-2ac99ad6b53c8085a21cd1cc16034512?source=copy_link), [Sketch](https://editor.p5js.org/giav2030/sketches/_v5jAQQu2)
    * Ana & Raven -- [sketch](https://editor.p5js.org/Raven2950/sketches/c7LplGNvv)
+   * Maythana & Lucas -- [sketch](https://editor.p5js.org/sw6889/sketches/b-4bih42I)
+
 
 
 ***
