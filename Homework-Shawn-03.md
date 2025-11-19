@@ -81,7 +81,7 @@
 * Jacob and Kurt [Blog](https://oremoose.github.io/GradBlog/ICM/ICM-Homework-Wk-10--and--11),[Sketch](https://editor.p5js.org/Oremoose/sketches/9VD7KX_0W)
 * Richard and Minami [Blog](https://www.notion.so/ICM-11-2b0771e09b35804a9de4ffcfbba3865d), [Spatial Conductor](https://editor.p5js.org/mandm/sketches/EWl3B_upd)
 * Shentong and Yuechen [Forest Morning](https://editor.p5js.org/sy2794/sketches/vsy2rPdJ0)
-* Noora and Minglu [ ](https://editor.p5js.org/mz4281/sketches/e9tT6edYF), [Blog]()
+* Noora and Minglu [Sketch](https://editor.p5js.org/mz4281/sketches/e9tT6edYF), [Blog](https://www.notion.so/SYNTHESIZER-2b0400f5c18680659182c1cb773317a1)
 
 
 ***
