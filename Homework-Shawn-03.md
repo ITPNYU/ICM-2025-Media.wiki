@@ -83,7 +83,7 @@
 * Shentong and Yuechen [Forest Morning](https://editor.p5js.org/sy2794/sketches/vsy2rPdJ0)
 * Noora and Minglu [Sketch](https://editor.p5js.org/mz4281/sketches/e9tT6edYF), [Blog](https://www.notion.so/SYNTHESIZER-2b0400f5c18680659182c1cb773317a1)
  * Liyah and Kassia -- [Speech Recognition](https://editor.p5js.org/colemanliyah/sketches/zd1s8UiXG)
-* Jeremy [All HomeworkSolved] (https://p5jsai.com)
+* Jeremy [All HomeworkSolved] (https://p5jsai.com) (https://editor.p5js.org/xelsed/sketches/X_5D0IM4V) (https://editor.p5js.org/xelsed/sketches/yND2DA_-P) (https://editor.p5js.org/xelsed/sketches/X_5D0IM4V) (https://editor.p5js.org/xelsed/sketches)
 
 
 ***
