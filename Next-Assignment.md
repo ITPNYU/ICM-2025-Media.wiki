@@ -25,7 +25,7 @@
    * [Comparative word frequency analysis to find unique keywords.](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/05_text.md#going-further)
    * [Tutorials on how to get data from web services.](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/06_data.md#data-apis-and-json)
 
-* DO (Due December 3rd):
+* DO:
    - [Complete this Worksheet](https://docs.google.com/document/d/1ujZtKR6skuisfF6I3qRRnVWWxj72CIJo/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
 
