@@ -37,7 +37,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Jisoo & Jasmine -- [Blog](https://alpine-offer-4da.notion.site/WK-10-2aaff2fa37408077b28cc16b8825685d?source=copy_link), [guess what](https://editor.p5js.org/jk9077itp/sketches/31Q5coPDj)
-   * Shloka & Elisa -- [blog]() [forest](https://editor.p5js.org/shlokamohanty/sketches/_SRPuMEPQ)
+   * Shloka & Elisa -- [blog](www.shlokamohanty.com/itp-introduction-to-computational-media/week-10) [forest](https://editor.p5js.org/shlokamohanty/sketches/_SRPuMEPQ)
    * nnenna & arjun -- [arjun's blog](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/icm_experiments_week-11_to_week-12-(music)), nnenna's blog; [sketch](https://arjunmakesthings.github.io/icm-2025/week-10_music-trials/index.html) (voice-a-synth).
    * matt & jua -- [blog](https://mattblanco.me/blog/2025/11/18/icm-2), [sketch "instrument" #1](https://editor.p5js.org/Matt-Blanco/sketches/TTxv5alR9Y) [sketch "instrument" #2](https://editor.p5js.org/Juakimmie/sketches/og3F1dhO8).
 
