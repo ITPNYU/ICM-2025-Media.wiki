@@ -1,7 +1,5 @@
 ## Week 12
 
-Remember no class next week on Nov 26
-
 * RESOURCES FROM CLASS:
    - [Text](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md)
    - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
