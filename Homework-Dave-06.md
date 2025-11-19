@@ -3,6 +3,8 @@
 * DAVE'S CLASS NOTES:
    - [Class Notes](https://colonelpanix.notion.site/ICM-Media-Week-12-Working-with-Text-2631fa2e49d981eeb5caf94559aed810?pvs=74)
 
+* Remember no class on November 26
+
 * RESOURCES:
    - [Text](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/05_text.md)
    - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
@@ -28,7 +30,7 @@
    * [Comparative word frequency analysis to find unique keywords.](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/05_text.md#going-further)
    * [Tutorials on how to get data from web services.](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/06_data.md#data-apis-and-json)
 
-* DO:
+* DO (Due December 3rd):
    - [Complete this Worksheet](https://docs.google.com/document/d/1xrT9Mt01-0HXPChbB9rzuVzrB6ZNyxkM/edit)
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
 
