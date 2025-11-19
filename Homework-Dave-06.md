@@ -58,6 +58,7 @@ Homework Links
  * Haoyu + Bolong [Blog](https://www.notion.so/ICM-2a26b4ba34668059ba53f573f932104d?source=copy_link), [Four Seasons](https://editor.p5js.org/Wh1earn/sketches/a646SkYsk).
  * Leo + Yutong [Blog](https://leozhengblog.notion.site/WristPad-2b05eb5fd59f80f7a70df87e653a186a?source=copy_link), [WristPad](https://editor.p5js.org/leoz1019/sketches/10U_tJZSD).
  * Merma + Lydia [Blog](https://www.notion.so/Intro-to-Comp-Media-26a1d4600d8e8041a04ed488827fab48?source=copy_link), [Musical Instrument](https://editor.p5js.org/Merma/sketches/iDubS2C0g)
+ * Alua [Blog]()[pinch instrument](https://editor.p5js.org/aluadesigns/sketches/tjx3-U99d)
 ## Week 10 (HW Due Nov 12) 
 
 
