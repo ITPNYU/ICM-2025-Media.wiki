@@ -13,7 +13,7 @@ READ AND WATCH: 3 Tutorial Videos for Text Manipulation
 Homework Links
   * Marcy +Yuqin -- [Blog](https://www.notion.so/WEEK10-2abdb8a39391806ab8c7dd34604f3165), [O-A-A-Sketch](https://editor.p5js.org/md6434/full/duL8iHZK2)
 
-  * Olivia + Tianchen [Blog-Nocturne](https://sunset-timbale-4ea.notion.site/Week11-26fc4b454b2680b8b9befdb40d279027?source=copy_link), [Sketch](https://editor.p5js.org/tianchengong/full/GLpRwl0tA).
+  * Olivia + Tianchen [Blog](https://sunset-timbale-4ea.notion.site/Week11-26fc4b454b2680b8b9befdb40d279027?source=copy_link), [Sketch-Nocturne](https://editor.p5js.org/tianchengong/full/GLpRwl0tA).
 ## Week 10 (HW Due Nov 12)
 
 * RESOURCES FROM CLASS:
