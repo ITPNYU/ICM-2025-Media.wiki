@@ -78,6 +78,8 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * James Kelleher -- [Week 4 - Audio](https://james-kelleher.notion.site/Week-4-Audio-2afaa83422dd80fa9161e47f69cd2d80), [fun audio adventure](https://editor.p5js.org/jk3047/sketches/2p5CVxkzr)
    * Jaye Du -- [Blog](https://jiayudu.com/icm2025#sound), [Hit the rat](https://editor.p5js.org/itsJayeee/sketches/YolrNrsIn)
+* Jacob and Kurt [Blog](https://oremoose.github.io/GradBlog/ICM/ICM-Homework-Wk-10--and--11),[Sketch](https://editor.p5js.org/Oremoose/sketches/9VD7KX_0W)
+
 
 ***
 ## Week 10
