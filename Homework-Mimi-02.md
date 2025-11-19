@@ -35,7 +35,7 @@
    - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/05_text.md#tutorials)
 
 #### Homework Links
-   * Shloka and Elisa -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](https://editor.p5js.org/shlokamohanty/sketches/_SRPuMEPQ)
+   *  -- [Title of Blog Post](Link to Blog Post), [Title of Sketch]()
 
 ***
 
