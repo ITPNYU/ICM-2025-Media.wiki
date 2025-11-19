@@ -37,7 +37,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Jisoo & Jasmine -- [Blog](https://alpine-offer-4da.notion.site/WK-10-2aaff2fa37408077b28cc16b8825685d?source=copy_link), [guess what](https://editor.p5js.org/jk9077itp/sketches/31Q5coPDj)
-   * Shloka & Elisa -- [Shloka]() [forest](https://editor.p5js.org/shlokamohanty/sketches/_SRPuMEPQ)
+   * Shloka & Elisa -- [blog]() [forest](https://editor.p5js.org/shlokamohanty/sketches/_SRPuMEPQ)
 
 ***
 
