@@ -80,6 +80,7 @@
    * Jaye Du -- [Blog](https://jiayudu.com/icm2025#sound), [Hit the rat](https://editor.p5js.org/itsJayeee/sketches/YolrNrsIn)
 * Jacob and Kurt [Blog](https://oremoose.github.io/GradBlog/ICM/ICM-Homework-Wk-10--and--11),[Sketch](https://editor.p5js.org/Oremoose/sketches/9VD7KX_0W)
 * Richard and Minami [Blog](https://www.notion.so/ICM-11-2b0771e09b35804a9de4ffcfbba3865d), [Spatial Conductor](https://editor.p5js.org/mandm/sketches/EWl3B_upd)
+* Shentong and Yuechen [Forest Morning](https://editor.p5js.org/sy2794/sketches/vsy2rPdJ0)
 
 
 ***
