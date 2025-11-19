@@ -208,6 +208,12 @@ With this in mind:
 * [Slides](https://docs.google.com/presentation/d/1Rnpbl3ZW5jQZAWEwYVwXi1kZgD1A2Wa6A2vRxvW_uHU/edit?usp=sharing)  
 * Demos:
     * [starter code](https://editor.p5js.org/samheckle/sketches/IkXaAYuoI)
+    * [mic recording with states](https://editor.p5js.org/samheckle/sketches/iAb9io-TZ)
+    * [phasing a sound file](https://editor.p5js.org/samheckle/sketches/lhFPyuQ6-)
+       * using `rate()` to adjust pitch and speed
+    * [multiple sound files in an array](https://editor.p5js.org/samheckle/sketches/UAAwaLS8A)
+    * [ramp up / fade away osc over time](https://editor.p5js.org/samheckle/sketches/cncMMHryK)
+         * using `getAmp()` to retrieve what the current volume is
 
 
 ## Assignment
