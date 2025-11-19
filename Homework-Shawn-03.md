@@ -81,7 +81,7 @@
 * Jacob and Kurt [Blog](https://oremoose.github.io/GradBlog/ICM/ICM-Homework-Wk-10--and--11),[Sketch](https://editor.p5js.org/Oremoose/sketches/9VD7KX_0W)
 * Richard and Minami [Blog](https://www.notion.so/ICM-11-2b0771e09b35804a9de4ffcfbba3865d), [Spatial Conductor](https://editor.p5js.org/mandm/sketches/EWl3B_upd)
 * Shentong and Yuechen [Forest Morning](https://editor.p5js.org/sy2794/sketches/vsy2rPdJ0)
-* Noora and Minglu [Sketch](https://editor.p5js.org/mz4281/sketches/e9tT6edYF), [Blog](https://www.notion.so/SYNTHESIZER-2b0400f5c18680659182c1cb773317a1)
+* Noora and Minglu [Sketch](https://editor.p5js.org/mz4281/sketches/e9tT6edYF), [Blog](https://www.notion.so/SYNTHESIZER-2b0400f5c18680659182c1cb773317a1), [Blog](https://www.notion.so/11-2a92233dd55a80c18f6dd1ffdd154358)
  * Liyah and Kassia -- [Speech Recognition](https://editor.p5js.org/KassiaKang/sketches/e8qlMJdhw)
 * Jeremy [All AllHomeWorkSolved] (https://www.p5js.ai/) (https://editor.p5js.org/xelsed/sketches/X_5D0IM4V) (https://editor.p5js.org/xelsed/sketches/yND2DA_-P) (https://editor.p5js.org/xelsed/sketches/X_5D0IM4V) (https://editor.p5js.org/xelsed/sketches)
 
