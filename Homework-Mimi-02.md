@@ -41,6 +41,7 @@
    * Kayla + Antonia -- [blog](https://www.tumblr.com/kscitp/800701372695724032/generative-comp-intro-to-computational-media?source=share), [generative comp](https://editor.p5js.org/roxwav/full/t7_CTw5t7)
    * Christina + Lingwu -- [Blog](https://www.notion.so/ICM-Week-10-Song-Group-Project-2a8c224450b58007a307f8ab602c8257), [Take Five](https://editor.p5js.org/tran.christina918/sketches/_ObjMAGo0)
    * Noah + Liesl -- [Singing Sirens](https://editor.p5js.org/nsb8333/sketches/X4hR89kjk)
+   * Duan + Betty --[Blog](https://www.notion.so/Week-11-Algorithmic-Sound-2b1a8bcf2cfa80b3a224c66f58db308a), [nostalgic jaunt](https://editor.p5js.org/mossrice/sketches/6ITEMsUDo)
 
 
 ***
