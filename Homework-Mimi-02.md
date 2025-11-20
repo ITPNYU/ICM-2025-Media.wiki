@@ -36,6 +36,7 @@
 
 #### Homework Links
    *  -- [Title of Blog Post](Link to Blog Post), [Title of Sketch]()
+   * Gabe and Cathy -- [Blog](https://www.notion.so/week-11-We-can-t-be-friends-2affa643e37b8026bb9ad31236850273?source=copy_link), [we can't be friends](https://editor.p5js.org/gg447062/sketches/xfPCKWQBe)
 
 ***
 
