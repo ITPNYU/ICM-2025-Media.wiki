@@ -40,7 +40,7 @@
    * Brian, Eshaan, Michael -- [Blog](https://www.notion.so/bjb2018/Chun-Li-2aacc69c745e8069942dd1945d876b07?source=copy_link), [Chun-Li](https://editor.p5js.org/bthedrop/full/h5QDrulCK)
    * Kayla + Antonia -- [blog](https://www.tumblr.com/kscitp/800701372695724032/generative-comp-intro-to-computational-media?source=share), [generative comp](https://editor.p5js.org/roxwav/full/t7_CTw5t7)
    * Christina + Lingwu -- [Blog](https://www.notion.so/ICM-Week-10-Song-Group-Project-2a8c224450b58007a307f8ab602c8257), [Take Five](https://editor.p5js.org/tran.christina918/sketches/_ObjMAGo0)
-   * Noah + Liesl --[Singing Sirens](https://editor.p5js.org/nsb8333/sketches/X4hR89kjk)
+   * Noah + Liesl -- [Singing Sirens](https://editor.p5js.org/nsb8333/sketches/X4hR89kjk)
 
 
 ***
