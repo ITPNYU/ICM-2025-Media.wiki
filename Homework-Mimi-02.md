@@ -43,6 +43,7 @@
    * Noah + Liesl -- [Singing Sirens](https://editor.p5js.org/nsb8333/sketches/X4hR89kjk)
    * Duan + Betty --[Blog](https://www.notion.so/Week-11-Algorithmic-Sound-2b1a8bcf2cfa80b3a224c66f58db308a), [nostalgic jaunt](https://editor.p5js.org/mossrice/sketches/6ITEMsUDo)
    * Galt&Alyssa—-[sketch](https://editor.p5js.org/galtmacdermot/sketches/Yjn3-Cxlw)
+   * Aditya & William —-[Loop Sequencer](https://editor.p5js.org/ad7944/sketches/QpK9W-sgx)
 
 
 ***
