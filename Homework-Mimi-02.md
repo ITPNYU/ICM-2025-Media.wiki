@@ -38,6 +38,7 @@
    *  -- [Title of Blog Post](Link to Blog Post), [Title of Sketch]()
    * Gabe and Cathy -- [Blog](https://www.notion.so/week-11-We-can-t-be-friends-2affa643e37b8026bb9ad31236850273?source=copy_link), [we can't be friends](https://editor.p5js.org/gg447062/sketches/xfPCKWQBe)
    * Brian, Eshaan, Michael -- [Blog](https://www.notion.so/bjb2018/Chun-Li-2aacc69c745e8069942dd1945d876b07?source=copy_link), [Chun-Li](https://editor.p5js.org/bthedrop/full/h5QDrulCK)
+   * Kayla + Antonia -- [blog](https://www.tumblr.com/kscitp/800701372695724032/generative-comp-intro-to-computational-media?source=share), [generative comp](https://editor.p5js.org/roxwav/full/t7_CTw5t7)
 
 ***
 
