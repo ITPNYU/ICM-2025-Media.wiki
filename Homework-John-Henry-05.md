@@ -16,7 +16,7 @@ ICM Section 05 • Mond
 
 </summary>
 
-### [Week 11 Slides]()
+### [Week 11 Slides](https://docs.google.com/presentation/d/1TU9EYC25wovpcew0smUPZBkzES2GKXyloZLt1e32gVw/edit?slide=id.p#slide=id.p)
 
 ### Sound Synthesis Resources:
 
