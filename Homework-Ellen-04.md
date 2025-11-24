@@ -14,7 +14,7 @@
 - [Week 9 • Nov 3 • Video and Pose Estimation](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-9--nov-3--video-and-pose-estimation)
 - [Week 10 • Nov 10 • Sound Synthesis](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-10--nov-10--sound-synthesis)
 - [Week 11 • Nov 17 • Data of Sound, Texts, APIs](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-11--nov-17--data-of-sound-text-apis)
-- Week 12 • Nov 24 • Final Project Proposals
+- [Week 12 • Nov 24 • Final Project Proposals](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-12--nov-24--final-project-proposals)
 - Week 13 • Dec 1 • Final Project User Testing
 - Week 14 • Dec 8 • Final Project Presentations
 
@@ -902,3 +902,54 @@ Thanks to [IMA Intro to ML for the Arts (Fall
     illustrate what’s in your head(s), e.g. include some keywords, images, or
     embed video, etc. Everyone will a few minutes each to share in our next
     class.
+
+## Week 12 • Nov 24 • Final Project Proposals
+
+### In class
+
+- Final project proposals
+- Discuss final project user testing
+
+### Assignment due at the start of next class
+
+- FINAL PROJECT PROTOTYPE
+  - PART 1 • Create a working prototype of your final project to user test in
+    class next week.
+    - If your project is screen-based, be prepared to share a live sketch,
+      full-screen if possible.
+    - If your project involves some type of physical interaction, ideally bring
+      it to class or show a short video (~2 min)
+  - PART 2 • Prepare for user testing
+    - Observing how others interact with your project is an incredibly valuable
+      part of the design process to understand what’s working (and not) in order
+      to improve the experience.
+    - Sometimes unexpected user behaviors and interaction outcomes provide
+      insights for developing projects in entirely new directions.
+    - User testing is not about getting everything perfect the first time! It’s
+      about **learning, iterating, and improving** based on these real-world insights.
+    - Consider the kind of feedback that will be most useful for your
+    project's development, and prepare at least two (2) open-ended, neutral
+    questions for your user testers that focus on specific aspects of your
+    project you're unsure of or wanting to know more about. This type of
+    question often leads to more genuine and useful feedback than "yes/no" or
+    leading questions. Some examples to consider:
+      - What do you think the main goal or message of this project is?
+      - What did you think was the first step?
+      - Did any specific part of the experience (visuals, sound, interaction)
+        evoke a particular reaction?
+      - Did any particular part of the project capture your attention or make
+        you curious? Why?
+      - Did you notice any parts that didn’t work the way you expected?
+      - Was there any point where you felt like you wanted to stop or didn’t
+        know what to do next?
+  - PART 3 • Document your prototype and your user-testing questions
+    - Document what you created for this stage. Aim to clearly communicate your
+      progress, what’s working so far, and what you’re still figuring out. 
+    - Your documentation should include:
+      - **A written description** of what you built for your prototype and what
+        specific aspect(s) you focused on developing this week.
+      - **Any relevant media** such as photos, screenshots, short videos, and code
+        that help show the current state of your project.
+      - **Your user-testing plan**, including the two (or more) open-ended
+      questions you prepared for our in-class testing.
+    - Submit on [our homework form](https://forms.gle/WrB5sQN4ogA9mPqf6).
