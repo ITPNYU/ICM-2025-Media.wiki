@@ -934,11 +934,7 @@ Thanks to [IMA Intro to ML for the Arts (Fall
     question often leads to more genuine and useful feedback than "yes/no" or
     leading questions. Some examples to consider:
       - What do you think the main goal or message of this project is?
-      - Did anything surprise you about this interaction? Why?
       - What did you think was the first step?
-      - Were there any parts of the experience/interaction where you felt stuck
-        or needed guidance?
-      - What emotions did you feel while interacting with this project?
       - Did any specific part of the experience (visuals, sound, interaction)
         evoke a particular reaction?
       - Did any particular part of the project capture your attention or make
@@ -946,16 +942,14 @@ Thanks to [IMA Intro to ML for the Arts (Fall
       - Did you notice any parts that didn’t work the way you expected?
       - Was there any point where you felt like you wanted to stop or didn’t
         know what to do next?
-      - Is there anything you would want to add or change about how it
-        functions?
   - PART 3 • Document your prototype and your user-testing questions
     - Document what you created for this stage. Aim to clearly communicate your
       progress, what’s working so far, and what you’re still figuring out. 
     - Your documentation should include:
-      - A written description of what you built for your prototype and what
+      - **A written description** of what you built for your prototype and what
         specific aspect(s) you focused on developing this week.
-      - Any relevant media such as photos, screenshots, short videos, and code
+      - **Any relevant media** such as photos, screenshots, short videos, and code
         that help show the current state of your project.
-      - Your user-testing plan, including the two (or more) open-ended
+      - **Your user-testing plan**, including the two (or more) open-ended
       questions you prepared for our in-class testing.
     - Submit on [our homework form](https://forms.gle/WrB5sQN4ogA9mPqf6).
