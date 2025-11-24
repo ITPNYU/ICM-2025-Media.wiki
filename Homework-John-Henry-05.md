@@ -83,7 +83,7 @@ from Ellen (mostly).
   - You!
   - [Static Corpora](https://github.com/dariusk/corpora/tree/master/data)
   - [Public APIs](https://github.com/public-apis/public-apis)
-  - [Data is Plural](https://tinyletter.com/data-is-plural/archive)
+  <!-- - [Data is Plural](https://tinyletter.com/data-is-plural/archive) -->
 - Related projects
   - [covid19impactproject](https://itp.nyu.edu/covid19impactproject/)
     - [covid19impactproject covid19-dashboard](https://itp.nyu.edu/covid19impactproject/covid19-dashboard/)
