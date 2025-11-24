@@ -67,7 +67,7 @@ from Ellen (mostly).
 
 #### Data & APIs
 
-- [Data Syllabus resources](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/06_data.md)
+- [Data Syllabus resources](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/06_data.md)
 - p5 examples
   - [loadJSON covid-19](https://editor.p5js.org/jht1493/sketches/JG-Wh7SQz)
   - [loadJSON covid19 graph](https://editor.p5js.org/jht1493/sketches/1ZajWH3S8)
@@ -137,7 +137,7 @@ from Ellen (mostly).
 
 - [thecodingtrain.com sound-synthesis](https://thecodingtrain.com/tracks/sound/sound/6-sound-synthesis)
 
-- [Week 11 Sound: Synthesis - syllabus resources](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/04_sound.md)
+- [Week 11 Sound: Synthesis - syllabus resources](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/04_sound.md)
 
 - [Sketches from video tutorial](https://editor.p5js.org/jht1493/collections/yKaB3Zfsm)
 
@@ -324,9 +324,9 @@ from Ellen p5 demos:
 
 ### Resources
 
-- [01_pixels - Week 8 syllabus resources](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/01_pixels.md)
+- [01_pixels - Week 8 syllabus resources](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/01_pixels.md)
 <!-- - [Week 8 sketches](https://editor.p5js.org/jht1493/collections/XKr_AXpaT) -->
-- [02_pixels - Week 9 syllabus resources](https://github.com/ITPNYU/ICM-2024-Media/blob/master/weeks/02_pixels.md)
+- [02_pixels - Week 9 syllabus resources](https://github.com/ITPNYU/ICM-2025-Media/blob/master/weeks/02_pixels.md)
 <!-- - [Week 9 sketches](https://editor.p5js.org/jht1493/collections/4fE4Q_kUE) -->
 
 #### latest ml5js tutorials
