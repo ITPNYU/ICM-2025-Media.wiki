@@ -85,6 +85,9 @@ from Ellen (mostly).
   - [Public APIs](https://github.com/public-apis/public-apis)
   - [Data is Plural](https://tinyletter.com/data-is-plural/archive)
 - Related projects
+  - [covid19impactproject](https://itp.nyu.edu/covid19impactproject/)
+    - [covid19impactproject covid19-dashboard](https://itp.nyu.edu/covid19impactproject/covid19-dashboard/)
+    - [covid19-ticker](https://p5videokit.github.io/covid19-ticker/src/index.html)
   - [Shirley Wu](https://shirleywu.studio/)
   - [Jason Snell](https://www.primary-assembly.com/)
   - [The Library of Missing Datasets by Mimi Onuoha](https://mimionuoha.com/the-library-of-missing-datasets)
