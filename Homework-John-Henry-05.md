@@ -1,4 +1,4 @@
-ICM Section 05 • Mond
+ICM Section 05 • Monday 12:20PM - 2:50PM EST in Room 408
 
 - [Week 1 - 7 • Code](https://github.com/ITPNYU/ICM-2025-Code/wiki/Homework-John-Henry-05)
 - [Week 8 • Oct 27 • Pixels: Pixels as Data](#week-8--oct-27--pixels-pixels-as-data)
@@ -18,7 +18,7 @@ ICM Section 05 • Mond
 
 </summary>
 
-### [Week 12 Slides]()
+### [Week 12 Slides](https://docs.google.com/presentation/d/1sdaF6faStIB7-RTyM1kperp4qO9bDcwn4atSnq-SnoQ/edit?slide=id.p#slide=id.p)
 
 ### In class:
 
