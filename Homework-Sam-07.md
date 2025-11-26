@@ -247,6 +247,7 @@ With this in mind:
 
 * Demos:
     * [starter code](https://editor.p5js.org/samheckle/sketches/J7KwSVYsl)
+    * [json file](https://github.com/dariusk/corpora/blob/master/data/divination/tarot_interpretations.json)
 
 ## Assignment
 - [ ] Prepare a final project proposal to talk about in our 1:1 meetings next week, on 12/2. You can book [here](https://calendar.app.google/pPRv3UNJGfFkJXZK9). You don't need a blog post for this meeting, but notes or other references (mood board, sketches, notes of ideas you are working with) would be useful to talk through. If the times available don't work, please send me an email so we can work out another time. 
