@@ -242,12 +242,18 @@ With this in mind:
 * MDN [Docs on Strings](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
 
 ### Misc Links
+* the [corpora project](https://github.com/dariusk/corpora/tree/master)
 
 ### Slides and Demos
 
 * Demos:
-    * [starter code](https://editor.p5js.org/samheckle/sketches/J7KwSVYsl)
+    * [basic string modifications](https://editor.p5js.org/samheckle/sketches/OR8Ge9qmw)
+        * strings are just arrays of characters, so we can use `[]` syntax and other array properties (like `length`)
+    * txt [starter code](https://editor.p5js.org/samheckle/sketches/0dbcc5Awy)
+        * demo [using txt files](https://editor.p5js.org/samheckle/sketches/J7KwSVYsl)
     * [json file](https://github.com/dariusk/corpora/blob/master/data/divination/tarot_interpretations.json)
+    * [using json files as data](https://editor.p5js.org/samheckle/sketches/nsdbAr-UN)
+        * using `loadJSON()` to load from an external file link (clicking the `raw` button on github file)
 
 ## Assignment
 - [ ] Prepare a final project proposal to talk about in our 1:1 meetings next week, on 12/2. You can book [here](https://calendar.app.google/pPRv3UNJGfFkJXZK9). You don't need a blog post for this meeting, but notes or other references (mood board, sketches, notes of ideas you are working with) would be useful to talk through. If the times available don't work, please send me an email so we can work out another time. 
