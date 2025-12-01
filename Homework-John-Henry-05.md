@@ -6,10 +6,9 @@ ICM Section 05 • Monday 12:20PM - 2:50PM EST in Room 408
 - [Week 10 • Nov 10 • Sound Analysis](#week-10-nov-10--sound-analysis)
 - [Week 11 • Nov 17 • Sound Synthesis](#week-11-nov-17--sound-synthesis)
 - [Week 12 • Nov 24 • Text Data](#week-12-nov-24--text-data)
-- [Week 13 • Dec 1 • prototype presentation]()
+- [Week 13 • Dec 1 • prototype presentation](#week-13-dec-1--prototype-presentation)
 - Week 14 • Dec 8 • Final Project Presentation
-<!-- - [Week 13 • Dec 1 • prototype presentation](#week-13-prototype-presentation)
-- [Week 14 • Dec 8 • Final Project Presentation](#week-14-final-project-presentation) -->
+<!-- - [Week 14 • Dec 8 • Final Project Presentation](#week-14-final-project-presentation) -->
 
 <details open>
 <summary>
