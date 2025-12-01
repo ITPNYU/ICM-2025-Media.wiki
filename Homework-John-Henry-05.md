@@ -40,7 +40,7 @@ ICM Section 05 • Monday 12:20PM - 2:50PM EST in Room 408
 
 </details>
 
-<details open>
+<details>
 <summary>
 
 ## Week 12 • Nov 24 • Text Data
@@ -153,7 +153,7 @@ from Ellen (mostly).
 
 </details>
 
-<details open>
+<details>
 <summary>
 
 ## Week 11 • Nov 17 • Sound Synthesis
@@ -275,7 +275,7 @@ from Ellen p5 demos:
 
 </details>
 
-<details open>
+<details>
 <summary>
 
 ## Week 10 • Nov 10 • Sound Analysis
@@ -342,7 +342,7 @@ from Ellen p5 demos:
 
 </details>
 
-<details open>
+<details>
 <summary>
 
 ## Week 9 • Nov 3 • Video
@@ -419,7 +419,7 @@ from Ellen p5 demos:
 
 </details>
 
-<details open>
+<details>
 <summary>
 
 ## Week 8 • Oct 27 • Pixels: Pixels as Data
