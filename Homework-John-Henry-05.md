@@ -6,10 +6,40 @@ ICM Section 05 • Monday 12:20PM - 2:50PM EST in Room 408
 - [Week 10 • Nov 10 • Sound Analysis](#week-10-nov-10--sound-analysis)
 - [Week 11 • Nov 17 • Sound Synthesis](#week-11-nov-17--sound-synthesis)
 - [Week 12 • Nov 24 • Text Data](#week-12-nov-24--text-data)
-- Week 13 • Dec 1 • prototype presentation
+- [Week 13 • Dec 1 • prototype presentation]()
 - Week 14 • Dec 8 • Final Project Presentation
 <!-- - [Week 13 • Dec 1 • prototype presentation](#week-13-prototype-presentation)
 - [Week 14 • Dec 8 • Final Project Presentation](#week-14-final-project-presentation) -->
+
+<details open>
+<summary>
+
+## Week 13 • Dec 1 • prototype presentation
+
+</summary>
+
+### [Week 13 Slides]()
+
+### In class
+
+- Final Project work in progress review
+
+### Assignment Final Project Presentation
+
+- Prepare a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects. Ideas for what you can shape your presentation:
+  - Big Question to Think About: How did "coding" this project help you understand what you were doing in a different way?
+  - You don't have to explain the whole thing. Pick one algorithm you wrote and deconstruct it for us.
+  - If your project is interactive, be prepared to have someone else in the class interact with it to demo what it does. (This includes preparing clear instructions.)
+  - If your project is an interactive instrument intended for performance, be prepared to perform a composed piece.
+  - If your project can only be demo'd outside of class, please show a short video (< 2 minutes) of the experience.
+  - If your project was a collaboration, explain what part you did.
+- Post documentation in the form of a blog post. Ideally something visual, some written thoughts, and code. How do you feel about WHY you want to use code in your work now compared with the beginning of the semester? If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
+
+- Submit your assignment on [our homework form](https://forms.gle/nGbcvjYAsMQsXPhM7).
+
+- Course evaluation
+
+</details>
 
 <details open>
 <summary>
@@ -249,7 +279,7 @@ from Ellen p5 demos:
 <details open>
 <summary>
 
-## [Week 10 • Nov 10 • Sound Analysis]
+## Week 10 • Nov 10 • Sound Analysis
 
 </summary>
 
