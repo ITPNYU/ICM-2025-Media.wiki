@@ -973,8 +973,10 @@ Thanks to [IMA Intro to ML for the Arts (Fall
     - Visual documentation such as a sketch running online, images, video, etc.
     - References such as links to related projects, code samples, etc.
     - What were some of the successes and challenges? What did you learn?
+    - What do you find interesting about what you did?
     - How do you feel about WHY you want to use code in your work now compared
       with the beginning of the semester?
+    - How did coding it make the final product different from using software?
     - If you are struggling with your project and can't get things to work, you
       should feel free to put your energy into writing about what didn't work
       (and vent any frustrations).
