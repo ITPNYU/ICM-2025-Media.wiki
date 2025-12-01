@@ -15,8 +15,8 @@
 - [Week 10 • Nov 10 • Sound Synthesis](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-10--nov-10--sound-synthesis)
 - [Week 11 • Nov 17 • Data of Sound, Texts, APIs](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-11--nov-17--data-of-sound-text-apis)
 - [Week 12 • Nov 24 • Final Project Proposals](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-12--nov-24--final-project-proposals)
-- Week 13 • Dec 1 • Final Project User Testing
-- Week 14 • Dec 8 • Final Project Presentations
+- [Week 13 • Dec 1 • Final Project User Testing](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-13--dec-1--final-project-user-testing)
+- [Week 14 • Dec 8 • Final Project Presentations](https://github.com/ITPNYU/ICM-2025-Media/wiki/Homework-Ellen-04#week-14--dec-8--final-project-presentations)
 
 ## About Our Section
 
@@ -953,3 +953,60 @@ Thanks to [IMA Intro to ML for the Arts (Fall
       - **Your user-testing plan**, including the two (or more) open-ended
       questions you prepared for our in-class testing.
     - Submit on [our homework form](https://forms.gle/WrB5sQN4ogA9mPqf6).
+
+## Week 13 • Dec 1 • Final Project User Testing
+
+### In class
+
+- User testing
+- Discuss next week
+
+### Assignment due at the start of next class
+
+- FINAL PROJECT
+  - **PART 1 • Complete your final project.**
+  - **PART 2 • Documentation.** Write your final project documentation in the form of a blog post
+    (or Notion, Google Doc, etc.). It's up to you to figure out how to best
+    document your project. Here are some guidelines if you aren't sure what to
+    include:
+    - Title and a brief written description
+    - Visual documentation such as a sketch running online, images, video, etc.
+    - References such as links to related projects, code samples, etc.
+    - What were some of the successes and challenges? What did you learn?
+    - How do you feel about WHY you want to use code in your work now compared
+      with the beginning of the semester?
+    - If you are struggling with your project and can't get things to work, you
+      should feel free to put your energy into writing about what didn't work
+      (and vent any frustrations).
+    - Describe next steps to further develop the project.
+    - **If the project is a collaboration**, each person needs to contribute code
+      and submit a post documenting their contributions to the project.
+    - Be sure to [cite the
+      sources](https://github.com/ITPNYU/ICM-2025-Media#statement-of-academic-integrity)
+      of any material / code you use with the exception of examples provided by
+      the instructors or demonstrated for the course.
+    - Submit on [our homework form](https://forms.gle/WrB5sQN4ogA9mPqf6).
+  - **PART 3 • Presentation (3 Slides in 3 Minutes)*.** To ensure everyone has
+    time to present and receive feedback next week, we will stick to a
+    structured format. [Please add three (3) slides to this deck to demonstrate
+    your project](https://docs.google.com/presentation/d/1cT2P4shVICVYtp8HVVPWcVESXMUcFiC_9gp3RdSOSd0/edit?slide=id.g3aabd51bda3_1_0#slide=id.g3aabd51bda3_1_0):
+    - **Slide 1 • Context.** What is the story? Who is it for? Include the
+      project title and a 1-sentence description.
+    - **Slide 2 • Demo.** Embed a video or screen recording of the project in
+        action (~1 min).
+      - NOTE: You may do a live demo, but please have a video here as a backup.
+        You may tab out to show a live sketch running in fullscreen mode only
+        if it is loaded and ready to go instantly.
+      - See these tips on [how to create a first‐person perspective demo of
+          your final](https://github.com/ITPNYU/ICM-2024-Media/wiki/How-to-create-a-first%E2%80%90person-perspective-demo-of-your-final) from Mimi Yin.
+    - **Slide 3 • Computation.** Highlight a specific aspect of the code. Show
+        us a snippet of logic, an algorithm, or a technical hurdle you solved to emphasize the computational aspects of the work.
+    - *NOTE: **If collaborating with a partner in our class**, you should each have a separate "Computation" slide, so your presentation will be four (4) slides long.
+
+## Week 14 • Dec 8 • Final Project Presentations
+
+### In class
+
+- Welcome and general notes
+- Final project presentations 🙌
+- [Course evaluation](https://go.blueja.io/rE6_NSkI90eYGzUqeMGdKQ)

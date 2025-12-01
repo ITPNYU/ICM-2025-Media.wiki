@@ -64,7 +64,7 @@ With this in mind:
 * Please follow [this citation guide](https://guides.library.harvard.edu/c.php?g=1330621&p=10046069)
 * If you fail to disclose the use of AI, you will receive a 0 on the assignment.
 
-<details open>
+<details>
 <summary>
 
 # Week 8
@@ -104,7 +104,7 @@ With this in mind:
 
 </details>
 
-<details open>
+<details>
 <summary>
 
 # Week 9
@@ -146,7 +146,7 @@ With this in mind:
 
 </details>
 
-<details open>
+<details>
 <summary>
 
 # Week 10
@@ -221,5 +221,54 @@ With this in mind:
     * What parameters of sound are you working with? Texture, rhythm, melody, something else?
     * Prepare 2-5 words to describe the sound as it progresses through time. What is the narrative? (Can be abstract.)
     * Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+
+</details>
+
+<details open>
+<summary>
+
+# Week 12
+
+</summary>
+
+## Outline
+* Homework share
+* Demos: Strings and Text
+
+## Links and Resources to Review
+* Review [ICM Media Week 12 Notes](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/05_text.md)
+   * The weekly ICM notes should be reviewed
+* Some interesting text explorations in the [weekly notes](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/05_text.md#going-further). 
+* MDN [Docs on Strings](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+
+### Misc Links
+* the [corpora project](https://github.com/dariusk/corpora/tree/master)
+
+### Slides and Demos
+
+* Demos:
+    * [basic string modifications](https://editor.p5js.org/samheckle/sketches/OR8Ge9qmw)
+        * strings are just arrays of characters, so we can use `[]` syntax and other array properties (like `length`)
+    * txt [starter code](https://editor.p5js.org/samheckle/sketches/0dbcc5Awy)
+        * demo [using txt files](https://editor.p5js.org/samheckle/sketches/J7KwSVYsl)
+    * [json file](https://github.com/dariusk/corpora/blob/master/data/divination/tarot_interpretations.json)
+    * [using json files as data](https://editor.p5js.org/samheckle/sketches/nsdbAr-UN)
+        * using `loadJSON()` to load from an external file link (clicking the `raw` button on github file)
+
+## Assignment
+- [ ] Prepare a final project proposal to talk about in our 1:1 meetings next week, on 12/2. You can book [here](https://calendar.app.google/pPRv3UNJGfFkJXZK9). You don't need a blog post for this meeting, but notes or other references (mood board, sketches, notes of ideas you are working with) would be useful to talk through. If the times available don't work, please send me an email so we can work out another time. 
+- [ ] Begin work on your final project, due 12/9. This is an open ended project to tackle any discoveries you might want to continue exploring from the beginning of the semester. 
+    - You are welcome to work in pairs for this project. 
+    - You are welcome to continue work on a previous project.
+    - You are welcome to do more research on an interesting topic and prototype with small explorations. 
+        - You are welcome to explore any of the [p5 libraries](https://p5js.org/libraries/directory/)
+        - You are welcome to explore https://tinytools.directory/
+        - Good benchmarks for choosing a library to work with: 
+            - What does the documentation look like?
+            - Is it well-supported by the p5 community? When was the last time the library was updated?
+            - Are there a lot of tutorials using the library?
+            - Is it an interesting topic to you?
+    - You are encouraged to combine this final with other classes! 
+
 
 </details>
