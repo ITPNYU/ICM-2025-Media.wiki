@@ -1000,6 +1000,5 @@ Thanks to [IMA Intro to ML for the Arts (Fall
       - See these tips on [how to create a first‐person perspective demo of
           your final](https://github.com/ITPNYU/ICM-2024-Media/wiki/How-to-create-a-first%E2%80%90person-perspective-demo-of-your-final) from Mimi Yin.
     - **Slide 3 • Computation.** Highlight a specific aspect of the code. Show
-        us a snippet of logic, an algorithm, or a technical hurdle you solved.
-        This is your chance to emphasize the computational aspects of the work.
+        us a snippet of logic, an algorithm, or a technical hurdle you solved to emphasize the computational aspects of the work.
     - *NOTE: **If collaborating with a partner in our class**, you should each have a separate "Computation" slide, so your presentation will be four (4) slides long.
