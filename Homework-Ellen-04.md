@@ -1002,3 +1002,11 @@ Thanks to [IMA Intro to ML for the Arts (Fall
     - **Slide 3 • Computation.** Highlight a specific aspect of the code. Show
         us a snippet of logic, an algorithm, or a technical hurdle you solved to emphasize the computational aspects of the work.
     - *NOTE: **If collaborating with a partner in our class**, you should each have a separate "Computation" slide, so your presentation will be four (4) slides long.
+
+## Week 14 • Dec 8 • Final Project Presentations
+
+### In class
+
+- Welcome and general notes
+- Final project presentations 🙌
+- [Course evaluation](https://go.blueja.io/rE6_NSkI90eYGzUqeMGdKQ)
