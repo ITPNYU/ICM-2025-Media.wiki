@@ -1,7 +1,7 @@
 ## Week 13: FINAL PRESENTATION!
 * RESOURCES FROM CLASS:
    - [Data](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/06_data.md)
-   - [Uncommented Random Word Generator](https://editor.p5js.org/icm4.0/sketches/wYcuRS4W-) | [Commented](https://editor.p5js.org/icm4.0/sketches/CKhNhmtNi)
+   - [Uncommented Random Word Generator](https://editor.p5js.org/icm4.0/sketches/pi-YSlWvh) | [Commented](https://editor.p5js.org/icm4.0/sketches/CKhNhmtNi)
    - [Markov Chain](https://editor.p5js.org/icm4.0/sketches/7HnHdJRC-)
    - [The animal didn't cross the road...](https://drive.google.com/file/d/11myio0QJw8tApAQ-YAEuqWd5jQoUK2Ar/view?usp=sharing) which is from [this excellent but dense article about LLM](https://medium.com/@b.terryjack/deep-learning-the-transformer-9ae5e9c5a190).
    - [Nostrils-Smile-Eyebrows](https://editor.p5js.org/icm4.0/sketches/y52yEUbMJ)
