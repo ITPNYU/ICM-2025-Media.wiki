@@ -8,8 +8,8 @@
    - [ml5](https://ml5js.org/)
    - [Teachable Machine](https://teachablemachine.withgoogle.com/)
  
-* DO: 
-   - Discover something! **What's clear to you now that wasn't so clear before?**
+* DO: **What's clear to you now that wasn't so clear before?**
+   - Discover something! 
    - You can take something you did earlier this semester and expand it. You can scratch a new itch. You can make a Frankenstein project by combining earlier code. And yes you can present the coding portion of your PComp final so long as you can speak to how you applied _**computational thinking**_ to shape the project. 
       - What do you find interesting about what you did?
       - How did coding it make the final product different from using software? 
