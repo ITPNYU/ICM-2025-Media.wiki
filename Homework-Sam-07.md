@@ -185,7 +185,7 @@ With this in mind:
 
 </details>
 
-<details open>
+<details>
 <summary>
 
 # Week 11
@@ -224,7 +224,7 @@ With this in mind:
 
 </details>
 
-<details open>
+<details>
 <summary>
 
 # Week 12
@@ -270,5 +270,46 @@ With this in mind:
             - Is it an interesting topic to you?
     - You are encouraged to combine this final with other classes! 
 
+
+</details>
+
+<details open>
+<summary>
+
+# Week 13
+
+</summary>
+
+## Outline
+* 1:1 meetings
+
+## Links and Resources to Review
+* Review [ICM Media Week 13 Notes](https://github.com/ITPNYU/ICM-2025-Media/blob/main/weeks/06_data.md)
+
+## Assignment
+- [ ] Complete work on your final project, due 12/9. This is an open ended project to tackle any discoveries you might want to continue exploring from the beginning of the semester. 
+    - You are welcome to work in pairs for this project. 
+    - You are welcome to continue work on a previous project.
+    - You are welcome to do more research on an interesting topic and prototype with small explorations. 
+        - You are welcome to explore any of the [p5 libraries](https://p5js.org/libraries/directory/)
+        - You are welcome to explore https://tinytools.directory/
+        - Good benchmarks for choosing a library to work with: 
+            - What does the documentation look like?
+            - Is it well-supported by the p5 community? When was the last time the library was updated?
+            - Are there a lot of tutorials using the library?
+            - Is it an interesting topic to you?
+    - You are encouraged to combine this final with other classes! 
+
+</details>
+
+<details open>
+<summary>
+
+# Week 14
+
+</summary>
+
+## Outline
+* Final Presentations
 
 </details>
