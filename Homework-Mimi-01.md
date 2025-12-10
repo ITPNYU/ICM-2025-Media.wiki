@@ -24,6 +24,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * matt & arjun -- [matt's blog](https://mattblanco.me/blog/2025/12/10/icm-final); [arjun's blog post](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/final-project); [sketch](https://mattblanco.me/barns_rooms_no_moss/), [code](https://github.com/Matt-Blanco/barns_rooms_no_moss).
    * Shloka -- [blog](https://www.shlokamohanty.com/itp-introduction-to-computational-media/final), [code](https://editor.p5js.org/shlokamohanty/sketches/QJU0ycKLu)
+   * Julia -- [sketch](https://editor.p5js.org/JuliaQi/sketches/EFze1ASWm)
 ***
 
 ## Week 12
