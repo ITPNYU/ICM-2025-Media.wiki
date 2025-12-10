@@ -29,6 +29,7 @@
    * Yutong + Allen -- [Blog](https://www.notion.so/Final-Blog-2c369abe4bf080b380b4f9cc6f15c10f?source=copy_link), [Flappy Scream](https://editor.p5js.org/dino2001/sketches/cjNla09vR)
    * Tianchen -- [Blog](https://comfortable-drink-522.notion.site/Mission-On-2c29066e2c7880e09cbce18f6e8019b8?source=copy_link), [Mission On](https://editor.p5js.org/tianchengong/sketches/OtsgpvXcN)
    * Marcy -- [Blog](https://www.notion.so/FINAL-2c4db8a3939180399fbecf5956bd214f), [final](https://editor.p5js.org/md6434/sketches/K0e-Vwkbz)
+   * Olivia + Steve -- [blog](https://sunset-timbale-4ea.notion.site/week-13-2bec4b454b2680b8807ff224244062eb?source=copy_link), [Catdo](https://editor.p5js.org/olibiabi/sketches/xezWmghFM)
 
 ## Week 12
 
