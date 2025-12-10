@@ -24,6 +24,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
+   * Yuqin + Haoyu -- [Blog](https://www.notion.so/Final-Cosmic-Touch-2c53b21882be805fb07dd63af4278d84?source=copy_link), [Cosmic Touch](https://editor.p5js.org/yg3785/full/-vmaQRW2B)
 
 
 ## Week 12
