@@ -31,6 +31,7 @@
    * Valerie -- [Blog](https://www.notion.so/Final-Project-2c399ad6b53c80bb90c8faa573edfafa?source=copy_link), [Sketch](https://editor.p5js.org/Valerie-Lin/sketches/y7ftJSecB)
    * Ana -- [sketch](https://ana-konzen.github.io/bodydoll/), [blog](https://www.notion.so/Physical-Computing-I-ICM-Final-2c45ddb24d8a81649445d96755886c9a?source=copy_link)
    * Elisa -- [sketch](https://editor.p5js.org/TIEElisa/sketches/OK4grWsjZ)
+   * Lucas -- [sketch](https://editor.p5js.org/sw6889/sketches/luRVQ9aIv)
 ***
 
 ## Week 12
