@@ -20,6 +20,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
      Jeremy Deutsch https://p5js.ai/ https://hwpipeline-production.up.railway.app/  https://github.com/xelsed/ITP-ICMhw#week-13-final-projects
  * Jacob Watkins -[Final Blog post](https://oremoose.github.io/GradBlog/ICM/ICM-Final),[SSTV Image editor](https://editor.p5js.org/Oremoose/sketches/pJU8rJXZG)
+ * Kurt Qian -- [Final Project](),[Magic Mirror](https://editor.p5js.org/kurtqian2002/sketches/4alwO7mbF)
 
 
 ***
