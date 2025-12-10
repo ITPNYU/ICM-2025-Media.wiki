@@ -25,6 +25,7 @@
    * matt & arjun -- [matt's blog](https://mattblanco.me/blog/2025/12/10/icm-final); [arjun's blog post](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/final-project); [sketch](https://mattblanco.me/barns_rooms_no_moss/), [code](https://github.com/Matt-Blanco/barns_rooms_no_moss).
    * Shloka -- [blog](https://www.shlokamohanty.com/itp-introduction-to-computational-media/final), [code](https://editor.p5js.org/shlokamohanty/sketches/QJU0ycKLu)
    * Julia -- [sketch](https://editor.p5js.org/JuliaQi/sketches/EFze1ASWm)
+   * Raven -- [sketch](https://editor.p5js.org/Raven2950/sketches/XDW58gb3e);[blog](https://www.notion.so/Final-2c542ee31e9d80c28cb3ccec746007a4?source=copy_link)
 ***
 
 ## Week 12
