@@ -22,7 +22,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
-   * matt & arjun -- matt's blog; [arjun's blog post](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/final-project); sketch.
+   * matt & arjun -- matt's blog; [arjun's blog post](https://arjunmakesthings.github.io/itp-blog/intro-to-computational-media/final-project); [sketch](https://mattblanco.me/barns_rooms_no_moss/), [code](https://github.com/Matt-Blanco/barns_rooms_no_moss).
 
 ***
 
