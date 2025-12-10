@@ -29,7 +29,7 @@
    * Ivan -- [code](https://editor.p5js.org/giav2030/sketches/59sMCWhFI), [sketch](https://editor.p5js.org/giav2030/full/59sMCWhFI)
    * Jua -- [sketch](https://editor.p5js.org/Juakimmie/sketches/RAbb5Ov5E), [blog](https://www.notion.so/Week-14-2c56da1aec6280b09adbf2ed4184fbf1)
    * Valerie -- [Blog](https://www.notion.so/Final-Project-2c399ad6b53c80bb90c8faa573edfafa?source=copy_link), [Sketch](https://editor.p5js.org/Valerie-Lin/sketches/y7ftJSecB)
-   * Ana -- [sketch](https://ana-konzen.github.io/bodydoll/)
+   * Ana -- [sketch](https://ana-konzen.github.io/bodydoll/), [blog](https://www.notion.so/Physical-Computing-I-ICM-Final-2c45ddb24d8a81649445d96755886c9a?source=copy_link)
 ***
 
 ## Week 12
