@@ -31,6 +31,7 @@
    * Marcy -- [Blog](https://www.notion.so/FINAL-2c4db8a3939180399fbecf5956bd214f), [final](https://editor.p5js.org/md6434/sketches/K0e-Vwkbz)
    * Olivia + Steve -- [blog](https://sunset-timbale-4ea.notion.site/week-13-2bec4b454b2680b8807ff224244062eb?source=copy_link), [Catdo](https://editor.p5js.org/olibiabi/sketches/xezWmghFM)
    * Merma -- [Blog](https://www.notion.so/Wielding-Snow-Interactive-Particles-with-p5-js-ml5-js-2c50f38a654280a5843ee360f546588b?source=copy_link)
+   * Kylie -- [Blog] (https://www.notion.so/ICM-Final-Project-2c55cc4dfdba80368268e3e1ac2a4fa5?source=copy_link) [final] (https://editor.p5js.org/kr3531/sketches/ffVviAQup)
 
 ## Week 12
 
