@@ -29,6 +29,7 @@
    * Lingwu & Alyssa - [Digital Menu](https://editor.p5js.org/Lingwuli05/sketches/c7l_8jB88)
    * Michael -- [3Dish](https://editor.p5js.org/MichaelNadavNYU/sketches/l6gfY9q0E)
    * Christina - [pov: you are a tissue](https://editor.p5js.org/ct3450/full/PGBQgDN9W)
+   * Cathy - [Musical Relationship](https://editor.p5js.org/cvd9683-gif/sketches/j-_OcVCd0)
 
 
 
