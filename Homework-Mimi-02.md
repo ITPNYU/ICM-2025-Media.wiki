@@ -31,7 +31,7 @@
    * Christina - [pov: you are a tissue](https://editor.p5js.org/ct3450/full/PGBQgDN9W)
    * Cathy - [Musical Relationship](https://editor.p5js.org/cvd9683-gif/sketches/j-_OcVCd0)
    * Liesl - [dream gallery]https://editor.p5js.org/Lieslge/sketches/-qSOya_B0
-   * Gabriel - [mouth synth]https://editor.p5js.org/gg447062/full/-4CXp0EJk
+   * Gabriel - [sketch] https://editor.p5js.org/gg447062/full/-4CXp0EJk
 
 ***
 
