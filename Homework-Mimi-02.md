@@ -26,6 +26,7 @@
    * Noah Black -- [Handelbrot](https://blog.noah.black/intro-to-comp-media/handala-or-handelbrot/), [Sketch](https://editor.p5js.org/noahblack/full/koIRB-TzH)
    * Kayla Shomar-Corbett -- [double six Again](https://editor.p5js.org/roxwav/sketches/teT20Azek), [blog](https://www.tumblr.com/kscitp/802652195315236864/intro-to-comp-media-double-six-again?source=share)
    * Betty Zhang -- [Soulmate?](https://editor.p5js.org/bettyz-mushroom/sketches/fBCt2oany), [blog](https://volcano-hamburger-626.notion.site/Final-project-2c6e739d23aa80e6b3c8d96b53455316?source=copy_link)
+   * Lingwu & Alyssa - [Digital Menu](https://editor.p5js.org/Lingwuli05/sketches/c7l_8jB88)
 
 
 
