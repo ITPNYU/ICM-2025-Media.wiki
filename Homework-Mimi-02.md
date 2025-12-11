@@ -23,7 +23,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code)
    * Brian B -- [b.APP](https://www.notion.so/bjb2018/b-APP-Health-Tracker-2c6cc69c745e80ef995bfb9b190b4298?source=copy_link), [b.APP](https://editor.p5js.org/bthedrop/full/WWegqTWDDL)
-   * Noah Black -- [Handelbrot](https://blog.noah.black/intro-to-comp-media/handala-or-handelbrot/), [Sketch](https://editor.p5js.org/noahblack/sketches/koIRB-TzH)
+   * Noah Black -- [Handelbrot](https://blog.noah.black/intro-to-comp-media/handala-or-handelbrot/), [Sketch](https://editor.p5js.org/noahblack/full/koIRB-TzH)
    * Kayla Shomar-Corbett -- [double six Again](https://editor.p5js.org/roxwav/sketches/teT20Azek), [blog](https://www.tumblr.com/kscitp/802652195315236864/intro-to-comp-media-double-six-again?source=share)
 
 ***
