@@ -28,7 +28,7 @@
    * Betty Zhang -- [Soulmate?](https://editor.p5js.org/bettyz-mushroom/sketches/fBCt2oany), [blog](https://volcano-hamburger-626.notion.site/Final-project-2c6e739d23aa80e6b3c8d96b53455316?source=copy_link)
    * Lingwu & Alyssa - [Digital Menu](https://editor.p5js.org/Lingwuli05/sketches/c7l_8jB88)
    * Michael -- [3Dish](https://editor.p5js.org/MichaelNadavNYU/sketches/l6gfY9q0E)
-   * Christina - [pov: you are a tissue](https://editor.p5js.org/ct3450/full/PGBQgDN9W)
+   * Christina - [pov: you are a tissue](https://editor.p5js.org/ct3450/full/PGBQgDN9W), [code](https://editor.p5js.org/ct3450/sketches/PGBQgDN9W)
    * Cathy - [Musical Relationship](https://editor.p5js.org/cvd9683-gif/sketches/j-_OcVCd0)
    * Liesl - [dream gallery]https://editor.p5js.org/Lieslge/sketches/-qSOya_B0
    * Gabriel - [sketch] https://editor.p5js.org/gg447062/full/-4CXp0EJk
