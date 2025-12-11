@@ -33,6 +33,7 @@
    * Liesl - [dream gallery]https://editor.p5js.org/Lieslge/sketches/-qSOya_B0
    * Gabriel - [sketch] https://editor.p5js.org/gg447062/full/-4CXp0EJk
    * Antonia - [sketch](https://editor.p5js.org/ahz2032/sketches/qF_OY-GTK)
+* Duan [sketch riso](https://editor.p5js.org/mossrice/sketches/ecnhlguZr), [present mode](https://editor.p5js.org/mossrice/full/ecnhlguZr), OR the [PComp interactive photobooth](https://editor.p5js.org/mossrice/sketches/i-b_AB-y9)
 
 ***
 
